@@ -10,4 +10,4 @@
 	url = https://github.com/ultraembedded/core_soc.git
 [submodule "deps/riscv"]
 	path = deps/riscv
-	url = https://github.com/ultraembedded/riscv.git
+	url = https://github.com/beforewind/riscv.git
