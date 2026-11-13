@@ -181,7 +181,12 @@ dport_bridge u_dport_bridge
 );
 
 
-riscv_core u_core
+riscv_core
+#(
+  .MEM_CACHE_ADDR_MIN(32'h8000_0000),
+  .MEM_CACHE_ADDR_MAX(32'h8FFF_FFFF)
+)
+u_core
 (
     // Inputs
      .clk_i(clk_i)

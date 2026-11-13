@@ -36,6 +36,22 @@ t_time timer_now(void)
 {
 	return cpu_timer_get_count() / CPU_KHZ;
 }
+
+t_time cycle_now(void)
+{
+    unsigned long value;
+    asm volatile ("csrr %0, cycle" : "=r" (value) : );
+    return value;
+}
+
+t_time instret_now(void)
+{
+    unsigned long value;
+    asm volatile ("csrr %0, instret" : "=r" (value) : );
+    return value;
+}
+
+
 //--------------------------------------------------------------------------
 // times:
 //--------------------------------------------------------------------------

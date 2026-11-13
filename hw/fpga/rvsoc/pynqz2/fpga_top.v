@@ -160,7 +160,7 @@ wire           axi_mem_rready_w;
 
 axi_ram #(
     .DATA_WIDTH(32),
-    .ADDR_WIDTH(16),
+    .ADDR_WIDTH(16),  // 16-64KB，18-256KB
     .STRB_WIDTH(32/8),
     .ID_WIDTH(4),
     .PIPELINE_OUTPUT(0)

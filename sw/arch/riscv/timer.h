@@ -20,6 +20,8 @@ typedef unsigned long   t_time;
 // General timer
 void            timer_init(void);
 t_time          timer_now(void);
+t_time          cycle_now(void);
+t_time          instret_now(void);
 static long     timer_diff(t_time a, t_time b) { return (long)(a - b); } 
 void            timer_sleep(int timeMs);
 

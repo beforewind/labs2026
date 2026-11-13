@@ -210,7 +210,7 @@ assign axi_awaddr_o  = {req_w[31:2], 2'b0};
 assign axi_wvalid_o  = req_is_write_w && !wvalid_inhibit_q;
 assign axi_wdata_o   = req_w[63:32];
 assign axi_wstrb_o   = req_w[67:64];
-assign axi_awid_o    = 4'd4;
+assign axi_awid_o    = 4'd4;  // 这里有固定的id，所以通过老的axi4_arb模块，可以收到到正确的响应  //
 assign axi_awlen_o   = 8'b0;
 assign axi_awburst_o = 2'b01;
 assign axi_wlast_o   = 1'b1;
@@ -225,7 +225,7 @@ assign write_complete_w = (awvalid_inhibit_q || axi_awready_i) &&
 //-------------------------------------------------------------
 assign axi_arvalid_o = req_is_read_w;
 assign axi_araddr_o  = {req_w[31:2], 2'b0};
-assign axi_arid_o    = 4'd4;
+assign axi_arid_o    = 4'd4;  // 这里有固定的id，所以通过老的axi4_arb模块，可以收到到正确的响应  //
 assign axi_arlen_o   = 8'b0;
 assign axi_arburst_o = 2'b01;
 

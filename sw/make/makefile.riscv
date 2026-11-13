@@ -1,3 +1,10 @@
+
+ifeq ($(MAKE_DIR),)
+${error - MAKE_DIR not specified}
+endif
+
+SW_ROOT := $(abspath $(MAKE_DIR)/..)
+
 ###############################################################################
 # RISC-V Flags
 ###############################################################################
@@ -19,10 +26,10 @@ COMPILER = gcc
 # Platform
 ###############################################################################
 PLATFORM    ?= machine-fpga
-PLATFORM_DIR = ./arch/riscv
+PLATFORM_DIR = $(SW_ROOT)/arch/riscv
 
 BASE_ADDRESS ?= 0x00000000
-MEM_SIZE     ?= 65535
+MEM_SIZE     ?= 65536
 
 ARCH_CFLAGS += -DMACHINE_FPGA
 ARCH_LFLAGS += -nostartfiles -nodefaultlibs -lm
@@ -39,22 +46,26 @@ EXTRA_SRC += $(PLATFORM_DIR)/boot.S
 LINKER_SCRIPT ?= linker_script.ld
 EXTRA_CFLAGS += -DLINK_TYPE_RAM
 
+# coremark
+EXTRA_CFLAGS += -nostdlib -nostartfiles -ffreestanding
+#EXTRA_CFLAGS += -nostdlib -nostartfiles
+
 ###############################################################################
 # Board Settings
 ###############################################################################
-SRC_DIR     += ./lib/libstd
+SRC_DIR     += $(SW_ROOT)/lib/libstd
 SRC_DIR     += $(PLATFORM_DIR)
-ARCH_LFLAGS += -T./arch/$(ARCH)/$(LINKER_SCRIPT)
+ARCH_LFLAGS += -T$(SW_ROOT)/arch/$(ARCH)/$(LINKER_SCRIPT)
 
 ###############################################################################
 # Run
 ###############################################################################
-ifeq ($(PLATFORM),machine-fpga)
+ifeq ($(PLATFORM), machine-fpga)
   BRIDGE_TYPE ?= uart
-  BAUD_RATE   ?= 1000000
-  TARGET_PORT ?= /dev/ttyUSB2
+  BAUD_RATE   ?= 115200
+  TARGET_PORT ?= COM10
   TOOLS_ARGS  := -t $(BRIDGE_TYPE) -d $(TARGET_PORT) -b $(BAUD_RATE)
-  RUN_PREFIX  ?= ../run.py $(TOOLS_ARGS) -f 
+  RUN_PREFIX  ?= python $(SW_ROOT)/../scripts/run_win.py $(TOOLS_ARGS) -f 
 endif
 
 

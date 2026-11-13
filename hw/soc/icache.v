@@ -523,7 +523,7 @@ assign req_error_o = axi_error_q;
 // AXI Write channel (unused)
 assign axi_awvalid_o = 1'b0;
 assign axi_awaddr_o  = 32'b0;
-assign axi_awid_o    = 4'b0;
+assign axi_awid_o    = 4'b0;  // 对指令cache来说，该写地址通道是无效的 //
 assign axi_awlen_o   = 8'b0;
 assign axi_awburst_o = 2'b0;
 assign axi_wvalid_o  = 1'b0;
@@ -536,7 +536,7 @@ assign axi_bready_o  = 1'b0;
 assign axi_arvalid_o = (state_q == STATE_LOOKUP && next_state_r == STATE_REFILL) || axi_arvalid_q;
 assign axi_araddr_o  = {lookup_addr_q[31:ICACHE_LINE_SIZE_W], {(ICACHE_LINE_SIZE_W){1'b0}}};
 assign axi_arburst_o = 2'd1; // INCR
-assign axi_arid_o    = 4'd8;
+assign axi_arid_o    = 4'd8; // 这里有固定的id，所以通过老的axi4_arb模块，可以收到到正确的响应  //
 assign axi_arlen_o   = 8'd7;
 assign axi_rready_o  = 1'b1;
 

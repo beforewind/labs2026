@@ -11,15 +11,18 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="198,384.759 ns"></ZoomStartTime>
-      <ZoomEndTime time="198,620.060 ns"></ZoomEndTime>
-      <Cursor1Time time="198,496.659 ns"></Cursor1Time>
+      <ZoomStartTime time="4,076,459.704 ns"></ZoomStartTime>
+      <ZoomEndTime time="4,076,820.060 ns"></ZoomEndTime>
+      <Cursor1Time time="4,076,760.000 ns"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="588"></NameColumnWidth>
-      <ValueColumnWidth column_width="185"></ValueColumnWidth>
+      <ValueColumnWidth column_width="153"></ValueColumnWidth>
    </column_width_setting>
-   <WVObjectSize size="1030" />
+   <WVObjectSize size="1562" />
+   <wave_markers>
+      <marker time="106373861" label="" />
+   </wave_markers>
    <wvobject fp_name="/tb_top/clk125mhz" type="logic">
       <obj_property name="ElementShortName">clk125mhz</obj_property>
       <obj_property name="ObjectShortName">clk125mhz</obj_property>
@@ -1760,13 +1763,13 @@
       <obj_property name="ElementShortName">C_SCK_RATIO[31:0]</obj_property>
       <obj_property name="ObjectShortName">C_SCK_RATIO[31:0]</obj_property>
    </wvobject>
-   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/clk_i" type="logic">
-      <obj_property name="ElementShortName">clk_i</obj_property>
-      <obj_property name="ObjectShortName">clk_i</obj_property>
-   </wvobject>
    <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/rst_i" type="logic">
       <obj_property name="ElementShortName">rst_i</obj_property>
       <obj_property name="ObjectShortName">rst_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/clk_i" type="logic">
+      <obj_property name="ElementShortName">clk_i</obj_property>
+      <obj_property name="ObjectShortName">clk_i</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_data_rd_i" type="array">
       <obj_property name="ElementShortName">mem_d_data_rd_i[31:0]</obj_property>
@@ -1787,26 +1790,6 @@
    <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_resp_tag_i" type="array">
       <obj_property name="ElementShortName">mem_d_resp_tag_i[10:0]</obj_property>
       <obj_property name="ObjectShortName">mem_d_resp_tag_i[10:0]</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_accept_i" type="logic">
-      <obj_property name="ElementShortName">mem_i_accept_i</obj_property>
-      <obj_property name="ObjectShortName">mem_i_accept_i</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_valid_i" type="logic">
-      <obj_property name="ElementShortName">mem_i_valid_i</obj_property>
-      <obj_property name="ObjectShortName">mem_i_valid_i</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_error_i" type="logic">
-      <obj_property name="ElementShortName">mem_i_error_i</obj_property>
-      <obj_property name="ObjectShortName">mem_i_error_i</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_inst_i" type="array">
-      <obj_property name="ElementShortName">mem_i_inst_i[31:0]</obj_property>
-      <obj_property name="ObjectShortName">mem_i_inst_i[31:0]</obj_property>
-   </wvobject>
-   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/intr_i" type="logic">
-      <obj_property name="ElementShortName">intr_i</obj_property>
-      <obj_property name="ObjectShortName">intr_i</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/reset_vector_i" type="array">
       <obj_property name="ElementShortName">reset_vector_i[31:0]</obj_property>
@@ -1852,6 +1835,10 @@
       <obj_property name="ElementShortName">mem_d_flush_o</obj_property>
       <obj_property name="ObjectShortName">mem_d_flush_o</obj_property>
    </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/clk_i" type="logic">
+      <obj_property name="ElementShortName">clk_i</obj_property>
+      <obj_property name="ObjectShortName">clk_i</obj_property>
+   </wvobject>
    <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_rd_o" type="logic">
       <obj_property name="ElementShortName">mem_i_rd_o</obj_property>
       <obj_property name="ObjectShortName">mem_i_rd_o</obj_property>
@@ -1867,6 +1854,26 @@
    <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_pc_o" type="array">
       <obj_property name="ElementShortName">mem_i_pc_o[31:0]</obj_property>
       <obj_property name="ObjectShortName">mem_i_pc_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_accept_i" type="logic">
+      <obj_property name="ElementShortName">mem_i_accept_i</obj_property>
+      <obj_property name="ObjectShortName">mem_i_accept_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_valid_i" type="logic">
+      <obj_property name="ElementShortName">mem_i_valid_i</obj_property>
+      <obj_property name="ObjectShortName">mem_i_valid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_error_i" type="logic">
+      <obj_property name="ElementShortName">mem_i_error_i</obj_property>
+      <obj_property name="ObjectShortName">mem_i_error_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_inst_i" type="array">
+      <obj_property name="ElementShortName">mem_i_inst_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_i_inst_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/intr_i" type="logic">
+      <obj_property name="ElementShortName">intr_i</obj_property>
+      <obj_property name="ObjectShortName">intr_i</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_writeback_w" type="logic">
       <obj_property name="ElementShortName">mmu_lsu_writeback_w</obj_property>
@@ -3587,6 +3594,2130 @@
    <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_flush_o" type="logic">
       <obj_property name="ElementShortName">mem_d_flush_o</obj_property>
       <obj_property name="ObjectShortName">mem_d_flush_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_writeback_w" type="logic">
+      <obj_property name="ElementShortName">mmu_lsu_writeback_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_writeback_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_in_priv_w" type="array">
+      <obj_property name="ElementShortName">fetch_in_priv_w[1:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch_in_priv_w[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mul_opcode_rd_idx_w" type="array">
+      <obj_property name="ElementShortName">mul_opcode_rd_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">mul_opcode_rd_idx_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_flush_w" type="logic">
+      <obj_property name="ElementShortName">mmu_flush_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_flush_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/lsu_opcode_pc_w" type="array">
+      <obj_property name="ElementShortName">lsu_opcode_pc_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_opcode_pc_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_accept_w" type="logic">
+      <obj_property name="ElementShortName">fetch_accept_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_accept_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_opcode_rd_idx_w" type="array">
+      <obj_property name="ElementShortName">csr_opcode_rd_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_opcode_rd_idx_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_exec_source_w" type="array">
+      <obj_property name="ElementShortName">branch_exec_source_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_exec_source_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_opcode_rb_operand_w" type="array">
+      <obj_property name="ElementShortName">csr_opcode_rb_operand_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_opcode_rb_operand_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/writeback_div_value_w" type="array">
+      <obj_property name="ElementShortName">writeback_div_value_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_div_value_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_opcode_valid_w" type="logic">
+      <obj_property name="ElementShortName">csr_opcode_valid_w</obj_property>
+      <obj_property name="ObjectShortName">csr_opcode_valid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_csr_request_w" type="logic">
+      <obj_property name="ElementShortName">branch_csr_request_w</obj_property>
+      <obj_property name="ObjectShortName">branch_csr_request_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_ifetch_inst_w" type="array">
+      <obj_property name="ElementShortName">mmu_ifetch_inst_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mmu_ifetch_inst_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/opcode_pc_w" type="array">
+      <obj_property name="ElementShortName">opcode_pc_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_pc_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/opcode_rb_idx_w" type="array">
+      <obj_property name="ElementShortName">opcode_rb_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_rb_idx_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_error_w" type="logic">
+      <obj_property name="ElementShortName">mmu_lsu_error_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_error_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mul_opcode_valid_w" type="logic">
+      <obj_property name="ElementShortName">mul_opcode_valid_w</obj_property>
+      <obj_property name="ObjectShortName">mul_opcode_valid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_mxr_w" type="logic">
+      <obj_property name="ElementShortName">mmu_mxr_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_mxr_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_d_exec_priv_w" type="array">
+      <obj_property name="ElementShortName">branch_d_exec_priv_w[1:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_d_exec_priv_w[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_ifetch_valid_w" type="logic">
+      <obj_property name="ElementShortName">mmu_ifetch_valid_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_ifetch_valid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_opcode_invalid_w" type="logic">
+      <obj_property name="ElementShortName">csr_opcode_invalid_w</obj_property>
+      <obj_property name="ObjectShortName">csr_opcode_invalid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_writeback_exception_w" type="array">
+      <obj_property name="ElementShortName">csr_writeback_exception_w[5:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_writeback_exception_w[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_instr_mul_w" type="logic">
+      <obj_property name="ElementShortName">fetch_instr_mul_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_instr_mul_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_exec_is_ret_w" type="logic">
+      <obj_property name="ElementShortName">branch_exec_is_ret_w</obj_property>
+      <obj_property name="ObjectShortName">branch_exec_is_ret_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_writeback_exception_addr_w" type="array">
+      <obj_property name="ElementShortName">csr_writeback_exception_addr_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_writeback_exception_addr_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_wr_w" type="array">
+      <obj_property name="ElementShortName">mmu_lsu_wr_w[3:0]</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_wr_w[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_in_fault_w" type="logic">
+      <obj_property name="ElementShortName">fetch_in_fault_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_in_fault_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_request_w" type="logic">
+      <obj_property name="ElementShortName">branch_request_w</obj_property>
+      <obj_property name="ObjectShortName">branch_request_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_opcode_pc_w" type="array">
+      <obj_property name="ElementShortName">csr_opcode_pc_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_opcode_pc_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/writeback_mem_valid_w" type="logic">
+      <obj_property name="ElementShortName">writeback_mem_valid_w</obj_property>
+      <obj_property name="ObjectShortName">writeback_mem_valid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_result_e1_exception_w" type="array">
+      <obj_property name="ElementShortName">csr_result_e1_exception_w[5:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_result_e1_exception_w[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_csr_pc_w" type="array">
+      <obj_property name="ElementShortName">branch_csr_pc_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_csr_pc_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_data_wr_w" type="array">
+      <obj_property name="ElementShortName">mmu_lsu_data_wr_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_data_wr_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_fault_page_w" type="logic">
+      <obj_property name="ElementShortName">fetch_fault_page_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_fault_page_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_resp_tag_w" type="array">
+      <obj_property name="ElementShortName">mmu_lsu_resp_tag_w[10:0]</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_resp_tag_w[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_req_tag_w" type="array">
+      <obj_property name="ElementShortName">mmu_lsu_req_tag_w[10:0]</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_req_tag_w[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/opcode_ra_operand_w" type="array">
+      <obj_property name="ElementShortName">opcode_ra_operand_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_ra_operand_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/squash_decode_w" type="logic">
+      <obj_property name="ElementShortName">squash_decode_w</obj_property>
+      <obj_property name="ObjectShortName">squash_decode_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_dec_fault_page_w" type="logic">
+      <obj_property name="ElementShortName">fetch_dec_fault_page_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_dec_fault_page_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mul_opcode_opcode_w" type="array">
+      <obj_property name="ElementShortName">mul_opcode_opcode_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mul_opcode_opcode_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/exec_hold_w" type="logic">
+      <obj_property name="ElementShortName">exec_hold_w</obj_property>
+      <obj_property name="ObjectShortName">exec_hold_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_instr_invalid_w" type="logic">
+      <obj_property name="ElementShortName">fetch_instr_invalid_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_instr_invalid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_pc_w" type="array">
+      <obj_property name="ElementShortName">branch_pc_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_pc_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mul_opcode_ra_idx_w" type="array">
+      <obj_property name="ElementShortName">mul_opcode_ra_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">mul_opcode_ra_idx_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_opcode_rb_idx_w" type="array">
+      <obj_property name="ElementShortName">csr_opcode_rb_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_opcode_rb_idx_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/lsu_stall_w" type="logic">
+      <obj_property name="ElementShortName">lsu_stall_w</obj_property>
+      <obj_property name="ObjectShortName">lsu_stall_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_exec_is_not_taken_w" type="logic">
+      <obj_property name="ElementShortName">branch_exec_is_not_taken_w</obj_property>
+      <obj_property name="ObjectShortName">branch_exec_is_not_taken_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_exec_pc_w" type="array">
+      <obj_property name="ElementShortName">branch_exec_pc_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_exec_pc_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/opcode_opcode_w" type="array">
+      <obj_property name="ElementShortName">opcode_opcode_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_opcode_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mul_opcode_pc_w" type="array">
+      <obj_property name="ElementShortName">mul_opcode_pc_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mul_opcode_pc_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_d_exec_request_w" type="logic">
+      <obj_property name="ElementShortName">branch_d_exec_request_w</obj_property>
+      <obj_property name="ObjectShortName">branch_d_exec_request_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mul_opcode_ra_operand_w" type="array">
+      <obj_property name="ElementShortName">mul_opcode_ra_operand_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mul_opcode_ra_operand_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_exec_is_taken_w" type="logic">
+      <obj_property name="ElementShortName">branch_exec_is_taken_w</obj_property>
+      <obj_property name="ObjectShortName">branch_exec_is_taken_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_dec_fault_fetch_w" type="logic">
+      <obj_property name="ElementShortName">fetch_dec_fault_fetch_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_dec_fault_fetch_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_dec_valid_w" type="logic">
+      <obj_property name="ElementShortName">fetch_dec_valid_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_dec_valid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_fault_fetch_w" type="logic">
+      <obj_property name="ElementShortName">fetch_fault_fetch_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_fault_fetch_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/lsu_opcode_invalid_w" type="logic">
+      <obj_property name="ElementShortName">lsu_opcode_invalid_w</obj_property>
+      <obj_property name="ObjectShortName">lsu_opcode_invalid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_addr_w" type="array">
+      <obj_property name="ElementShortName">mmu_lsu_addr_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_addr_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mul_hold_w" type="logic">
+      <obj_property name="ElementShortName">mul_hold_w</obj_property>
+      <obj_property name="ObjectShortName">mul_hold_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_ifetch_accept_w" type="logic">
+      <obj_property name="ElementShortName">mmu_ifetch_accept_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_ifetch_accept_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_ack_w" type="logic">
+      <obj_property name="ElementShortName">mmu_lsu_ack_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_ack_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_pc_w" type="array">
+      <obj_property name="ElementShortName">fetch_pc_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch_pc_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_ifetch_invalidate_w" type="logic">
+      <obj_property name="ElementShortName">mmu_ifetch_invalidate_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_ifetch_invalidate_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mul_opcode_rb_operand_w" type="array">
+      <obj_property name="ElementShortName">mul_opcode_rb_operand_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mul_opcode_rb_operand_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_csr_priv_w" type="array">
+      <obj_property name="ElementShortName">branch_csr_priv_w[1:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_csr_priv_w[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_exec_request_w" type="logic">
+      <obj_property name="ElementShortName">branch_exec_request_w</obj_property>
+      <obj_property name="ObjectShortName">branch_exec_request_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/lsu_opcode_ra_operand_w" type="array">
+      <obj_property name="ElementShortName">lsu_opcode_ra_operand_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_opcode_ra_operand_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/div_opcode_valid_w" type="logic">
+      <obj_property name="ElementShortName">div_opcode_valid_w</obj_property>
+      <obj_property name="ObjectShortName">div_opcode_valid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_priv_w" type="array">
+      <obj_property name="ElementShortName">branch_priv_w[1:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_priv_w[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_rd_w" type="logic">
+      <obj_property name="ElementShortName">mmu_lsu_rd_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_rd_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_dec_pc_w" type="array">
+      <obj_property name="ElementShortName">fetch_dec_pc_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch_dec_pc_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/interrupt_inhibit_w" type="logic">
+      <obj_property name="ElementShortName">interrupt_inhibit_w</obj_property>
+      <obj_property name="ObjectShortName">interrupt_inhibit_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_ifetch_error_w" type="logic">
+      <obj_property name="ElementShortName">mmu_ifetch_error_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_ifetch_error_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/writeback_mem_exception_w" type="array">
+      <obj_property name="ElementShortName">writeback_mem_exception_w[5:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_mem_exception_w[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_instr_lsu_w" type="logic">
+      <obj_property name="ElementShortName">fetch_instr_lsu_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_instr_lsu_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_priv_d_w" type="array">
+      <obj_property name="ElementShortName">mmu_priv_d_w[1:0]</obj_property>
+      <obj_property name="ObjectShortName">mmu_priv_d_w[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/opcode_ra_idx_w" type="array">
+      <obj_property name="ElementShortName">opcode_ra_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_ra_idx_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_opcode_ra_operand_w" type="array">
+      <obj_property name="ElementShortName">csr_opcode_ra_operand_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_opcode_ra_operand_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/writeback_mem_value_w" type="array">
+      <obj_property name="ElementShortName">writeback_mem_value_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_mem_value_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/writeback_div_valid_w" type="logic">
+      <obj_property name="ElementShortName">writeback_div_valid_w</obj_property>
+      <obj_property name="ObjectShortName">writeback_div_valid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mul_opcode_rb_idx_w" type="array">
+      <obj_property name="ElementShortName">mul_opcode_rb_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">mul_opcode_rb_idx_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/opcode_invalid_w" type="logic">
+      <obj_property name="ElementShortName">opcode_invalid_w</obj_property>
+      <obj_property name="ObjectShortName">opcode_invalid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_instr_branch_w" type="logic">
+      <obj_property name="ElementShortName">fetch_instr_branch_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_instr_branch_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_ifetch_pc_w" type="array">
+      <obj_property name="ElementShortName">mmu_ifetch_pc_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mmu_ifetch_pc_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_ifetch_rd_w" type="logic">
+      <obj_property name="ElementShortName">mmu_ifetch_rd_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_ifetch_rd_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_ifetch_flush_w" type="logic">
+      <obj_property name="ElementShortName">mmu_ifetch_flush_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_ifetch_flush_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/lsu_opcode_rd_idx_w" type="array">
+      <obj_property name="ElementShortName">lsu_opcode_rd_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_opcode_rd_idx_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/lsu_opcode_opcode_w" type="array">
+      <obj_property name="ElementShortName">lsu_opcode_opcode_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_opcode_opcode_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_load_fault_w" type="logic">
+      <obj_property name="ElementShortName">mmu_load_fault_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_load_fault_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_satp_w" type="array">
+      <obj_property name="ElementShortName">mmu_satp_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mmu_satp_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_result_e1_wdata_w" type="array">
+      <obj_property name="ElementShortName">csr_result_e1_wdata_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_result_e1_wdata_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/opcode_rb_operand_w" type="array">
+      <obj_property name="ElementShortName">opcode_rb_operand_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_rb_operand_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_invalidate_w" type="logic">
+      <obj_property name="ElementShortName">mmu_lsu_invalidate_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_invalidate_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_dec_accept_w" type="logic">
+      <obj_property name="ElementShortName">fetch_dec_accept_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_dec_accept_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_opcode_ra_idx_w" type="array">
+      <obj_property name="ElementShortName">csr_opcode_ra_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_opcode_ra_idx_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/ifence_w" type="logic">
+      <obj_property name="ElementShortName">ifence_w</obj_property>
+      <obj_property name="ObjectShortName">ifence_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_instr_exec_w" type="logic">
+      <obj_property name="ElementShortName">fetch_instr_exec_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_instr_exec_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/opcode_rd_idx_w" type="array">
+      <obj_property name="ElementShortName">opcode_rd_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_rd_idx_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_writeback_wdata_w" type="array">
+      <obj_property name="ElementShortName">csr_writeback_wdata_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_writeback_wdata_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_writeback_write_w" type="logic">
+      <obj_property name="ElementShortName">csr_writeback_write_w</obj_property>
+      <obj_property name="ObjectShortName">csr_writeback_write_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/take_interrupt_w" type="logic">
+      <obj_property name="ElementShortName">take_interrupt_w</obj_property>
+      <obj_property name="ObjectShortName">take_interrupt_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_result_e1_value_w" type="array">
+      <obj_property name="ElementShortName">csr_result_e1_value_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_result_e1_value_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_d_exec_pc_w" type="array">
+      <obj_property name="ElementShortName">branch_d_exec_pc_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_d_exec_pc_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_valid_w" type="logic">
+      <obj_property name="ElementShortName">fetch_valid_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_valid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_writeback_waddr_w" type="array">
+      <obj_property name="ElementShortName">csr_writeback_waddr_w[11:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_writeback_waddr_w[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_exec_is_jmp_w" type="logic">
+      <obj_property name="ElementShortName">branch_exec_is_jmp_w</obj_property>
+      <obj_property name="ObjectShortName">branch_exec_is_jmp_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_cacheable_w" type="logic">
+      <obj_property name="ElementShortName">mmu_lsu_cacheable_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_cacheable_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_instr_csr_w" type="logic">
+      <obj_property name="ElementShortName">fetch_instr_csr_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_instr_csr_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/lsu_opcode_valid_w" type="logic">
+      <obj_property name="ElementShortName">lsu_opcode_valid_w</obj_property>
+      <obj_property name="ObjectShortName">lsu_opcode_valid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_dec_instr_w" type="array">
+      <obj_property name="ElementShortName">fetch_dec_instr_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch_dec_instr_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_result_e1_write_w" type="logic">
+      <obj_property name="ElementShortName">csr_result_e1_write_w</obj_property>
+      <obj_property name="ObjectShortName">csr_result_e1_write_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_opcode_opcode_w" type="array">
+      <obj_property name="ElementShortName">csr_opcode_opcode_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_opcode_opcode_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_instr_div_w" type="logic">
+      <obj_property name="ElementShortName">fetch_instr_div_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_instr_div_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_instr_w" type="array">
+      <obj_property name="ElementShortName">fetch_instr_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch_instr_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mul_opcode_invalid_w" type="logic">
+      <obj_property name="ElementShortName">mul_opcode_invalid_w</obj_property>
+      <obj_property name="ObjectShortName">mul_opcode_invalid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/fetch_instr_rd_valid_w" type="logic">
+      <obj_property name="ElementShortName">fetch_instr_rd_valid_w</obj_property>
+      <obj_property name="ObjectShortName">fetch_instr_rd_valid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_data_rd_w" type="array">
+      <obj_property name="ElementShortName">mmu_lsu_data_rd_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_data_rd_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/exec_opcode_valid_w" type="logic">
+      <obj_property name="ElementShortName">exec_opcode_valid_w</obj_property>
+      <obj_property name="ObjectShortName">exec_opcode_valid_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/writeback_mul_value_w" type="array">
+      <obj_property name="ElementShortName">writeback_mul_value_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_mul_value_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_flush_w" type="logic">
+      <obj_property name="ElementShortName">mmu_lsu_flush_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_flush_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/lsu_opcode_rb_idx_w" type="array">
+      <obj_property name="ElementShortName">lsu_opcode_rb_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_opcode_rb_idx_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_accept_w" type="logic">
+      <obj_property name="ElementShortName">mmu_lsu_accept_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_lsu_accept_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/lsu_opcode_rb_operand_w" type="array">
+      <obj_property name="ElementShortName">lsu_opcode_rb_operand_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_opcode_rb_operand_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_sum_w" type="logic">
+      <obj_property name="ElementShortName">mmu_sum_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_sum_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/writeback_exec_value_w" type="array">
+      <obj_property name="ElementShortName">writeback_exec_value_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_exec_value_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/lsu_opcode_ra_idx_w" type="array">
+      <obj_property name="ElementShortName">lsu_opcode_ra_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_opcode_ra_idx_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/csr_writeback_exception_pc_w" type="array">
+      <obj_property name="ElementShortName">csr_writeback_exception_pc_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_writeback_exception_pc_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_store_fault_w" type="logic">
+      <obj_property name="ElementShortName">mmu_store_fault_w</obj_property>
+      <obj_property name="ObjectShortName">mmu_store_fault_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/branch_exec_is_call_w" type="logic">
+      <obj_property name="ElementShortName">branch_exec_is_call_w</obj_property>
+      <obj_property name="ObjectShortName">branch_exec_is_call_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/SUPPORT_MULDIV" type="array">
+      <obj_property name="ElementShortName">SUPPORT_MULDIV[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SUPPORT_MULDIV[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/SUPPORT_SUPER" type="array">
+      <obj_property name="ElementShortName">SUPPORT_SUPER[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SUPPORT_SUPER[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/SUPPORT_MMU" type="array">
+      <obj_property name="ElementShortName">SUPPORT_MMU[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SUPPORT_MMU[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/SUPPORT_LOAD_BYPASS" type="array">
+      <obj_property name="ElementShortName">SUPPORT_LOAD_BYPASS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SUPPORT_LOAD_BYPASS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/SUPPORT_MUL_BYPASS" type="array">
+      <obj_property name="ElementShortName">SUPPORT_MUL_BYPASS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SUPPORT_MUL_BYPASS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/SUPPORT_REGFILE_XILINX" type="array">
+      <obj_property name="ElementShortName">SUPPORT_REGFILE_XILINX[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SUPPORT_REGFILE_XILINX[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/EXTRA_DECODE_STAGE" type="array">
+      <obj_property name="ElementShortName">EXTRA_DECODE_STAGE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">EXTRA_DECODE_STAGE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/MEM_CACHE_ADDR_MIN" type="array">
+      <obj_property name="ElementShortName">MEM_CACHE_ADDR_MIN[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_CACHE_ADDR_MIN[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/MEM_CACHE_ADDR_MAX" type="array">
+      <obj_property name="ElementShortName">MEM_CACHE_ADDR_MAX[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_CACHE_ADDR_MAX[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/clk_i" type="logic">
+      <obj_property name="ElementShortName">clk_i</obj_property>
+      <obj_property name="ObjectShortName">clk_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/rst_i" type="logic">
+      <obj_property name="ElementShortName">rst_i</obj_property>
+      <obj_property name="ObjectShortName">rst_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_awvalid_i" type="logic">
+      <obj_property name="ElementShortName">cfg_awvalid_i</obj_property>
+      <obj_property name="ObjectShortName">cfg_awvalid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_awaddr_i" type="array">
+      <obj_property name="ElementShortName">cfg_awaddr_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cfg_awaddr_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_wvalid_i" type="logic">
+      <obj_property name="ElementShortName">cfg_wvalid_i</obj_property>
+      <obj_property name="ObjectShortName">cfg_wvalid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_wdata_i" type="array">
+      <obj_property name="ElementShortName">cfg_wdata_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cfg_wdata_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_wstrb_i" type="array">
+      <obj_property name="ElementShortName">cfg_wstrb_i[3:0]</obj_property>
+      <obj_property name="ObjectShortName">cfg_wstrb_i[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_bready_i" type="logic">
+      <obj_property name="ElementShortName">cfg_bready_i</obj_property>
+      <obj_property name="ObjectShortName">cfg_bready_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_arvalid_i" type="logic">
+      <obj_property name="ElementShortName">cfg_arvalid_i</obj_property>
+      <obj_property name="ObjectShortName">cfg_arvalid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_araddr_i" type="array">
+      <obj_property name="ElementShortName">cfg_araddr_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cfg_araddr_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_rready_i" type="logic">
+      <obj_property name="ElementShortName">cfg_rready_i</obj_property>
+      <obj_property name="ObjectShortName">cfg_rready_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_awready_o" type="logic">
+      <obj_property name="ElementShortName">cfg_awready_o</obj_property>
+      <obj_property name="ObjectShortName">cfg_awready_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_wready_o" type="logic">
+      <obj_property name="ElementShortName">cfg_wready_o</obj_property>
+      <obj_property name="ObjectShortName">cfg_wready_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_bvalid_o" type="logic">
+      <obj_property name="ElementShortName">cfg_bvalid_o</obj_property>
+      <obj_property name="ObjectShortName">cfg_bvalid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_bresp_o" type="array">
+      <obj_property name="ElementShortName">cfg_bresp_o[1:0]</obj_property>
+      <obj_property name="ObjectShortName">cfg_bresp_o[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_arready_o" type="logic">
+      <obj_property name="ElementShortName">cfg_arready_o</obj_property>
+      <obj_property name="ObjectShortName">cfg_arready_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_rvalid_o" type="logic">
+      <obj_property name="ElementShortName">cfg_rvalid_o</obj_property>
+      <obj_property name="ObjectShortName">cfg_rvalid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_rdata_o" type="array">
+      <obj_property name="ElementShortName">cfg_rdata_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cfg_rdata_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/cfg_rresp_o" type="array">
+      <obj_property name="ElementShortName">cfg_rresp_o[1:0]</obj_property>
+      <obj_property name="ObjectShortName">cfg_rresp_o[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/intr_o" type="logic">
+      <obj_property name="ElementShortName">intr_o</obj_property>
+      <obj_property name="ObjectShortName">intr_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/awvalid_q" type="logic">
+      <obj_property name="ElementShortName">awvalid_q</obj_property>
+      <obj_property name="ObjectShortName">awvalid_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/wvalid_q" type="logic">
+      <obj_property name="ElementShortName">wvalid_q</obj_property>
+      <obj_property name="ObjectShortName">wvalid_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/wr_cmd_accepted_w" type="logic">
+      <obj_property name="ElementShortName">wr_cmd_accepted_w</obj_property>
+      <obj_property name="ObjectShortName">wr_cmd_accepted_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/wr_data_accepted_w" type="logic">
+      <obj_property name="ElementShortName">wr_data_accepted_w</obj_property>
+      <obj_property name="ObjectShortName">wr_data_accepted_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/wr_addr_q" type="array">
+      <obj_property name="ElementShortName">wr_addr_q[7:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_addr_q[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/wr_addr_w" type="array">
+      <obj_property name="ElementShortName">wr_addr_w[7:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_addr_w[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/wr_data_q" type="array">
+      <obj_property name="ElementShortName">wr_data_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_data_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/read_en_w" type="logic">
+      <obj_property name="ElementShortName">read_en_w</obj_property>
+      <obj_property name="ObjectShortName">read_en_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/write_en_w" type="logic">
+      <obj_property name="ElementShortName">write_en_w</obj_property>
+      <obj_property name="ObjectShortName">write_en_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_ctrl0_wr_q" type="logic">
+      <obj_property name="ElementShortName">timer_ctrl0_wr_q</obj_property>
+      <obj_property name="ObjectShortName">timer_ctrl0_wr_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_ctrl0_interrupt_q" type="logic">
+      <obj_property name="ElementShortName">timer_ctrl0_interrupt_q</obj_property>
+      <obj_property name="ObjectShortName">timer_ctrl0_interrupt_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_ctrl0_interrupt_out_w" type="logic">
+      <obj_property name="ElementShortName">timer_ctrl0_interrupt_out_w</obj_property>
+      <obj_property name="ObjectShortName">timer_ctrl0_interrupt_out_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_ctrl0_enable_q" type="logic">
+      <obj_property name="ElementShortName">timer_ctrl0_enable_q</obj_property>
+      <obj_property name="ObjectShortName">timer_ctrl0_enable_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_ctrl0_enable_out_w" type="logic">
+      <obj_property name="ElementShortName">timer_ctrl0_enable_out_w</obj_property>
+      <obj_property name="ObjectShortName">timer_ctrl0_enable_out_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_cmp0_wr_q" type="logic">
+      <obj_property name="ElementShortName">timer_cmp0_wr_q</obj_property>
+      <obj_property name="ObjectShortName">timer_cmp0_wr_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_cmp0_value_q" type="array">
+      <obj_property name="ElementShortName">timer_cmp0_value_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timer_cmp0_value_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_cmp0_value_out_w" type="array">
+      <obj_property name="ElementShortName">timer_cmp0_value_out_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timer_cmp0_value_out_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_val0_wr_q" type="logic">
+      <obj_property name="ElementShortName">timer_val0_wr_q</obj_property>
+      <obj_property name="ObjectShortName">timer_val0_wr_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_val0_current_out_w" type="array">
+      <obj_property name="ElementShortName">timer_val0_current_out_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timer_val0_current_out_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_ctrl1_wr_q" type="logic">
+      <obj_property name="ElementShortName">timer_ctrl1_wr_q</obj_property>
+      <obj_property name="ObjectShortName">timer_ctrl1_wr_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_ctrl1_interrupt_q" type="logic">
+      <obj_property name="ElementShortName">timer_ctrl1_interrupt_q</obj_property>
+      <obj_property name="ObjectShortName">timer_ctrl1_interrupt_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_ctrl1_interrupt_out_w" type="logic">
+      <obj_property name="ElementShortName">timer_ctrl1_interrupt_out_w</obj_property>
+      <obj_property name="ObjectShortName">timer_ctrl1_interrupt_out_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_ctrl1_enable_q" type="logic">
+      <obj_property name="ElementShortName">timer_ctrl1_enable_q</obj_property>
+      <obj_property name="ObjectShortName">timer_ctrl1_enable_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_ctrl1_enable_out_w" type="logic">
+      <obj_property name="ElementShortName">timer_ctrl1_enable_out_w</obj_property>
+      <obj_property name="ObjectShortName">timer_ctrl1_enable_out_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_cmp1_wr_q" type="logic">
+      <obj_property name="ElementShortName">timer_cmp1_wr_q</obj_property>
+      <obj_property name="ObjectShortName">timer_cmp1_wr_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_cmp1_value_q" type="array">
+      <obj_property name="ElementShortName">timer_cmp1_value_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timer_cmp1_value_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_cmp1_value_out_w" type="array">
+      <obj_property name="ElementShortName">timer_cmp1_value_out_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timer_cmp1_value_out_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_val1_wr_q" type="logic">
+      <obj_property name="ElementShortName">timer_val1_wr_q</obj_property>
+      <obj_property name="ObjectShortName">timer_val1_wr_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_val1_current_out_w" type="array">
+      <obj_property name="ElementShortName">timer_val1_current_out_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timer_val1_current_out_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_val0_current_in_w" type="array">
+      <obj_property name="ElementShortName">timer_val0_current_in_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timer_val0_current_in_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_val1_current_in_w" type="array">
+      <obj_property name="ElementShortName">timer_val1_current_in_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timer_val1_current_in_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/data_r" type="array">
+      <obj_property name="ElementShortName">data_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/rvalid_q" type="logic">
+      <obj_property name="ElementShortName">rvalid_q</obj_property>
+      <obj_property name="ObjectShortName">rvalid_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/rd_data_q" type="array">
+      <obj_property name="ElementShortName">rd_data_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_data_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/bvalid_q" type="logic">
+      <obj_property name="ElementShortName">bvalid_q</obj_property>
+      <obj_property name="ObjectShortName">bvalid_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_val0_wr_req_w" type="logic">
+      <obj_property name="ElementShortName">timer_val0_wr_req_w</obj_property>
+      <obj_property name="ObjectShortName">timer_val0_wr_req_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer_val1_wr_req_w" type="logic">
+      <obj_property name="ElementShortName">timer_val1_wr_req_w</obj_property>
+      <obj_property name="ObjectShortName">timer_val1_wr_req_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer0_value_q" type="array">
+      <obj_property name="ElementShortName">timer0_value_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timer0_value_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer0_irq_w" type="logic">
+      <obj_property name="ElementShortName">timer0_irq_w</obj_property>
+      <obj_property name="ObjectShortName">timer0_irq_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer1_value_q" type="array">
+      <obj_property name="ElementShortName">timer1_value_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timer1_value_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/timer1_irq_w" type="logic">
+      <obj_property name="ElementShortName">timer1_irq_w</obj_property>
+      <obj_property name="ObjectShortName">timer1_irq_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_soc/u_timer/intr_q" type="logic">
+      <obj_property name="ElementShortName">intr_q</obj_property>
+      <obj_property name="ObjectShortName">intr_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/clk_i" type="logic">
+      <obj_property name="ElementShortName">clk_i</obj_property>
+      <obj_property name="ObjectShortName">clk_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/rst_i" type="logic">
+      <obj_property name="ElementShortName">rst_i</obj_property>
+      <obj_property name="ObjectShortName">rst_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/rd0_i" type="array">
+      <obj_property name="ElementShortName">rd0_i[4:0]</obj_property>
+      <obj_property name="ObjectShortName">rd0_i[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/rd0_value_i" type="array">
+      <obj_property name="ElementShortName">rd0_value_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rd0_value_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/ra0_i" type="array">
+      <obj_property name="ElementShortName">ra0_i[4:0]</obj_property>
+      <obj_property name="ObjectShortName">ra0_i[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/rb0_i" type="array">
+      <obj_property name="ElementShortName">rb0_i[4:0]</obj_property>
+      <obj_property name="ObjectShortName">rb0_i[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/ra0_value_o" type="array">
+      <obj_property name="ElementShortName">ra0_value_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ra0_value_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/rb0_value_o" type="array">
+      <obj_property name="ElementShortName">rb0_value_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rb0_value_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r1_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r1_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r1_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r2_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r2_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r2_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r3_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r3_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r3_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r4_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r4_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r4_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r5_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r5_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r5_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r6_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r6_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r6_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r7_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r7_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r7_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r8_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r8_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r8_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r9_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r9_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r9_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r10_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r10_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r10_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r11_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r11_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r11_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r12_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r12_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r12_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r13_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r13_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r13_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r14_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r14_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r14_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r15_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r15_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r15_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r16_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r16_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r16_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r17_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r17_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r17_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r18_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r18_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r18_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r19_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r19_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r19_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r20_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r20_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r20_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r21_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r21_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r21_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r22_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r22_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r22_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r23_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r23_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r23_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r24_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r24_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r24_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r25_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r25_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r25_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r26_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r26_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r26_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r27_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r27_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r27_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r28_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r28_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r28_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r29_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r29_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r29_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r30_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r30_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r30_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.reg_r31_q " type="array">
+      <obj_property name="ElementShortName">\REGFILE.reg_r31_q [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.reg_r31_q [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x0_zero_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x0_zero_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x0_zero_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x1_ra_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x1_ra_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x1_ra_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x2_sp_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x2_sp_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x2_sp_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x3_gp_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x3_gp_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x3_gp_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x4_tp_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x4_tp_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x4_tp_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x5_t0_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x5_t0_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x5_t0_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x6_t1_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x6_t1_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x6_t1_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x7_t2_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x7_t2_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x7_t2_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x8_s0_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x8_s0_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x8_s0_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x9_s1_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x9_s1_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x9_s1_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x10_a0_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x10_a0_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x10_a0_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x11_a1_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x11_a1_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x11_a1_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x12_a2_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x12_a2_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x12_a2_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x13_a3_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x13_a3_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x13_a3_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x14_a4_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x14_a4_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x14_a4_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x15_a5_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x15_a5_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x15_a5_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x16_a6_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x16_a6_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x16_a6_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x17_a7_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x17_a7_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x17_a7_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x18_s2_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x18_s2_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x18_s2_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x19_s3_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x19_s3_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x19_s3_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x20_s4_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x20_s4_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x20_s4_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x21_s5_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x21_s5_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x21_s5_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x22_s6_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x22_s6_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x22_s6_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x23_s7_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x23_s7_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x23_s7_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x24_s8_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x24_s8_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x24_s8_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x25_s9_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x25_s9_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x25_s9_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x26_s10_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x26_s10_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x26_s10_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x27_s11_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x27_s11_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x27_s11_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x28_t3_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x28_t3_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x28_t3_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x29_t4_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x29_t4_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x29_t4_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x30_t5_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x30_t5_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x30_t5_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.x31_t6_w " type="array">
+      <obj_property name="ElementShortName">\REGFILE.x31_t6_w [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.x31_t6_w [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.ra0_value_r " type="array">
+      <obj_property name="ElementShortName">\REGFILE.ra0_value_r [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.ra0_value_r [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/\REGFILE.rb0_value_r " type="array">
+      <obj_property name="ElementShortName">\REGFILE.rb0_value_r [31:0]</obj_property>
+      <obj_property name="ObjectShortName">\REGFILE.rb0_value_r [31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_issue/u_regfile/SUPPORT_REGFILE_XILINX" type="array">
+      <obj_property name="ElementShortName">SUPPORT_REGFILE_XILINX[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SUPPORT_REGFILE_XILINX[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/clk_i" type="logic">
+      <obj_property name="ElementShortName">clk_i</obj_property>
+      <obj_property name="ObjectShortName">clk_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/rst_i" type="logic">
+      <obj_property name="ElementShortName">rst_i</obj_property>
+      <obj_property name="ObjectShortName">rst_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/ext_intr_i" type="logic">
+      <obj_property name="ElementShortName">ext_intr_i</obj_property>
+      <obj_property name="ObjectShortName">ext_intr_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/timer_intr_i" type="logic">
+      <obj_property name="ElementShortName">timer_intr_i</obj_property>
+      <obj_property name="ObjectShortName">timer_intr_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/cpu_id_i" type="array">
+      <obj_property name="ElementShortName">cpu_id_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cpu_id_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/misa_i" type="array">
+      <obj_property name="ElementShortName">misa_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">misa_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/exception_i" type="array">
+      <obj_property name="ElementShortName">exception_i[5:0]</obj_property>
+      <obj_property name="ObjectShortName">exception_i[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/exception_pc_i" type="array">
+      <obj_property name="ElementShortName">exception_pc_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">exception_pc_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/exception_addr_i" type="array">
+      <obj_property name="ElementShortName">exception_addr_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">exception_addr_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_ren_i" type="logic">
+      <obj_property name="ElementShortName">csr_ren_i</obj_property>
+      <obj_property name="ObjectShortName">csr_ren_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_raddr_i" type="array">
+      <obj_property name="ElementShortName">csr_raddr_i[11:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_raddr_i[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_rdata_o" type="array">
+      <obj_property name="ElementShortName">csr_rdata_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_rdata_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_waddr_i" type="array">
+      <obj_property name="ElementShortName">csr_waddr_i[11:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_waddr_i[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_wdata_i" type="array">
+      <obj_property name="ElementShortName">csr_wdata_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_wdata_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_branch_o" type="logic">
+      <obj_property name="ElementShortName">csr_branch_o</obj_property>
+      <obj_property name="ObjectShortName">csr_branch_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_target_o" type="array">
+      <obj_property name="ElementShortName">csr_target_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_target_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/priv_o" type="array">
+      <obj_property name="ElementShortName">priv_o[1:0]</obj_property>
+      <obj_property name="ObjectShortName">priv_o[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/status_o" type="array">
+      <obj_property name="ElementShortName">status_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">status_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/satp_o" type="array">
+      <obj_property name="ElementShortName">satp_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">satp_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/interrupt_o" type="array">
+      <obj_property name="ElementShortName">interrupt_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">interrupt_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mepc_q" type="array">
+      <obj_property name="ElementShortName">csr_mepc_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mepc_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mcause_q" type="array">
+      <obj_property name="ElementShortName">csr_mcause_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mcause_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_sr_q" type="array">
+      <obj_property name="ElementShortName">csr_sr_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_sr_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mtvec_q" type="array">
+      <obj_property name="ElementShortName">csr_mtvec_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mtvec_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mip_q" type="array">
+      <obj_property name="ElementShortName">csr_mip_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mip_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mie_q" type="array">
+      <obj_property name="ElementShortName">csr_mie_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mie_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mpriv_q" type="array">
+      <obj_property name="ElementShortName">csr_mpriv_q[1:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mpriv_q[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mcycle_q" type="array">
+      <obj_property name="ElementShortName">csr_mcycle_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mcycle_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mcycle_h_q" type="array">
+      <obj_property name="ElementShortName">csr_mcycle_h_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mcycle_h_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mscratch_q" type="array">
+      <obj_property name="ElementShortName">csr_mscratch_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mscratch_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mtval_q" type="array">
+      <obj_property name="ElementShortName">csr_mtval_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mtval_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mtimecmp_q" type="array">
+      <obj_property name="ElementShortName">csr_mtimecmp_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mtimecmp_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mtime_ie_q" type="logic">
+      <obj_property name="ElementShortName">csr_mtime_ie_q</obj_property>
+      <obj_property name="ObjectShortName">csr_mtime_ie_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_medeleg_q" type="array">
+      <obj_property name="ElementShortName">csr_medeleg_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_medeleg_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mideleg_q" type="array">
+      <obj_property name="ElementShortName">csr_mideleg_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mideleg_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_sepc_q" type="array">
+      <obj_property name="ElementShortName">csr_sepc_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_sepc_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_stvec_q" type="array">
+      <obj_property name="ElementShortName">csr_stvec_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_stvec_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_scause_q" type="array">
+      <obj_property name="ElementShortName">csr_scause_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_scause_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_stval_q" type="array">
+      <obj_property name="ElementShortName">csr_stval_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_stval_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_satp_q" type="array">
+      <obj_property name="ElementShortName">csr_satp_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_satp_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_sscratch_q" type="array">
+      <obj_property name="ElementShortName">csr_sscratch_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_sscratch_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/irq_pending_r" type="array">
+      <obj_property name="ElementShortName">irq_pending_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">irq_pending_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/irq_masked_r" type="array">
+      <obj_property name="ElementShortName">irq_masked_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">irq_masked_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/irq_priv_r" type="array">
+      <obj_property name="ElementShortName">irq_priv_r[1:0]</obj_property>
+      <obj_property name="ObjectShortName">irq_priv_r[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/m_enabled_r" type="logic">
+      <obj_property name="ElementShortName">m_enabled_r</obj_property>
+      <obj_property name="ObjectShortName">m_enabled_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/m_interrupts_r" type="array">
+      <obj_property name="ElementShortName">m_interrupts_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m_interrupts_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/s_enabled_r" type="logic">
+      <obj_property name="ElementShortName">s_enabled_r</obj_property>
+      <obj_property name="ObjectShortName">s_enabled_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/s_interrupts_r" type="array">
+      <obj_property name="ElementShortName">s_interrupts_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_interrupts_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/irq_priv_q" type="array">
+      <obj_property name="ElementShortName">irq_priv_q[1:0]</obj_property>
+      <obj_property name="ObjectShortName">irq_priv_q[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mip_upd_q" type="logic">
+      <obj_property name="ElementShortName">csr_mip_upd_q</obj_property>
+      <obj_property name="ObjectShortName">csr_mip_upd_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/buffer_mip_w" type="logic">
+      <obj_property name="ElementShortName">buffer_mip_w</obj_property>
+      <obj_property name="ObjectShortName">buffer_mip_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/rdata_r" type="array">
+      <obj_property name="ElementShortName">rdata_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rdata_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mepc_r" type="array">
+      <obj_property name="ElementShortName">csr_mepc_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mepc_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mcause_r" type="array">
+      <obj_property name="ElementShortName">csr_mcause_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mcause_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mtval_r" type="array">
+      <obj_property name="ElementShortName">csr_mtval_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mtval_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_sr_r" type="array">
+      <obj_property name="ElementShortName">csr_sr_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_sr_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mtvec_r" type="array">
+      <obj_property name="ElementShortName">csr_mtvec_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mtvec_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mip_r" type="array">
+      <obj_property name="ElementShortName">csr_mip_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mip_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mie_r" type="array">
+      <obj_property name="ElementShortName">csr_mie_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mie_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mpriv_r" type="array">
+      <obj_property name="ElementShortName">csr_mpriv_r[1:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mpriv_r[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mcycle_r" type="array">
+      <obj_property name="ElementShortName">csr_mcycle_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mcycle_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mscratch_r" type="array">
+      <obj_property name="ElementShortName">csr_mscratch_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mscratch_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mtimecmp_r" type="array">
+      <obj_property name="ElementShortName">csr_mtimecmp_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mtimecmp_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mtime_ie_r" type="logic">
+      <obj_property name="ElementShortName">csr_mtime_ie_r</obj_property>
+      <obj_property name="ObjectShortName">csr_mtime_ie_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_medeleg_r" type="array">
+      <obj_property name="ElementShortName">csr_medeleg_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_medeleg_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mideleg_r" type="array">
+      <obj_property name="ElementShortName">csr_mideleg_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mideleg_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mip_next_q" type="array">
+      <obj_property name="ElementShortName">csr_mip_next_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mip_next_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_mip_next_r" type="array">
+      <obj_property name="ElementShortName">csr_mip_next_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_mip_next_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_sepc_r" type="array">
+      <obj_property name="ElementShortName">csr_sepc_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_sepc_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_stvec_r" type="array">
+      <obj_property name="ElementShortName">csr_stvec_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_stvec_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_scause_r" type="array">
+      <obj_property name="ElementShortName">csr_scause_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_scause_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_stval_r" type="array">
+      <obj_property name="ElementShortName">csr_stval_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_stval_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_satp_r" type="array">
+      <obj_property name="ElementShortName">csr_satp_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_satp_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/csr_sscratch_r" type="array">
+      <obj_property name="ElementShortName">csr_sscratch_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">csr_sscratch_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/is_exception_w" type="logic">
+      <obj_property name="ElementShortName">is_exception_w</obj_property>
+      <obj_property name="ObjectShortName">is_exception_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/exception_s_w" type="logic">
+      <obj_property name="ElementShortName">exception_s_w</obj_property>
+      <obj_property name="ObjectShortName">exception_s_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/branch_r" type="logic">
+      <obj_property name="ElementShortName">branch_r</obj_property>
+      <obj_property name="ObjectShortName">branch_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/branch_target_r" type="array">
+      <obj_property name="ElementShortName">branch_target_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_target_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/SUPPORT_MTIMECMP" type="array">
+      <obj_property name="ElementShortName">SUPPORT_MTIMECMP[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SUPPORT_MTIMECMP[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_csr/u_csrfile/SUPPORT_SUPER" type="array">
+      <obj_property name="ElementShortName">SUPPORT_SUPER[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SUPPORT_SUPER[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/clk_i" type="logic">
+      <obj_property name="ElementShortName">clk_i</obj_property>
+      <obj_property name="ObjectShortName">clk_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/rst_i" type="logic">
+      <obj_property name="ElementShortName">rst_i</obj_property>
+      <obj_property name="ObjectShortName">rst_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/priv_d_i" type="array">
+      <obj_property name="ElementShortName">priv_d_i[1:0]</obj_property>
+      <obj_property name="ObjectShortName">priv_d_i[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/sum_i" type="logic">
+      <obj_property name="ElementShortName">sum_i</obj_property>
+      <obj_property name="ObjectShortName">sum_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/mxr_i" type="logic">
+      <obj_property name="ElementShortName">mxr_i</obj_property>
+      <obj_property name="ObjectShortName">mxr_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/flush_i" type="logic">
+      <obj_property name="ElementShortName">flush_i</obj_property>
+      <obj_property name="ObjectShortName">flush_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/satp_i" type="array">
+      <obj_property name="ElementShortName">satp_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">satp_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_in_rd_i" type="logic">
+      <obj_property name="ElementShortName">fetch_in_rd_i</obj_property>
+      <obj_property name="ObjectShortName">fetch_in_rd_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_in_flush_i" type="logic">
+      <obj_property name="ElementShortName">fetch_in_flush_i</obj_property>
+      <obj_property name="ObjectShortName">fetch_in_flush_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_in_invalidate_i" type="logic">
+      <obj_property name="ElementShortName">fetch_in_invalidate_i</obj_property>
+      <obj_property name="ObjectShortName">fetch_in_invalidate_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_in_pc_i" type="array">
+      <obj_property name="ElementShortName">fetch_in_pc_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch_in_pc_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_in_priv_i" type="array">
+      <obj_property name="ElementShortName">fetch_in_priv_i[1:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch_in_priv_i[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_out_accept_i" type="logic">
+      <obj_property name="ElementShortName">fetch_out_accept_i</obj_property>
+      <obj_property name="ObjectShortName">fetch_out_accept_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_out_valid_i" type="logic">
+      <obj_property name="ElementShortName">fetch_out_valid_i</obj_property>
+      <obj_property name="ObjectShortName">fetch_out_valid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_out_error_i" type="logic">
+      <obj_property name="ElementShortName">fetch_out_error_i</obj_property>
+      <obj_property name="ObjectShortName">fetch_out_error_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_out_inst_i" type="array">
+      <obj_property name="ElementShortName">fetch_out_inst_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch_out_inst_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_addr_i" type="array">
+      <obj_property name="ElementShortName">lsu_in_addr_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_addr_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_data_wr_i" type="array">
+      <obj_property name="ElementShortName">lsu_in_data_wr_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_data_wr_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_rd_i" type="logic">
+      <obj_property name="ElementShortName">lsu_in_rd_i</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_rd_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_wr_i" type="array">
+      <obj_property name="ElementShortName">lsu_in_wr_i[3:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_wr_i[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_cacheable_i" type="logic">
+      <obj_property name="ElementShortName">lsu_in_cacheable_i</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_cacheable_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_req_tag_i" type="array">
+      <obj_property name="ElementShortName">lsu_in_req_tag_i[10:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_req_tag_i[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_invalidate_i" type="logic">
+      <obj_property name="ElementShortName">lsu_in_invalidate_i</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_invalidate_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_writeback_i" type="logic">
+      <obj_property name="ElementShortName">lsu_in_writeback_i</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_writeback_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_flush_i" type="logic">
+      <obj_property name="ElementShortName">lsu_in_flush_i</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_flush_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_data_rd_i" type="array">
+      <obj_property name="ElementShortName">lsu_out_data_rd_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_data_rd_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_accept_i" type="logic">
+      <obj_property name="ElementShortName">lsu_out_accept_i</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_accept_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_ack_i" type="logic">
+      <obj_property name="ElementShortName">lsu_out_ack_i</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_ack_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_error_i" type="logic">
+      <obj_property name="ElementShortName">lsu_out_error_i</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_error_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_resp_tag_i" type="array">
+      <obj_property name="ElementShortName">lsu_out_resp_tag_i[10:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_resp_tag_i[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_in_accept_o" type="logic">
+      <obj_property name="ElementShortName">fetch_in_accept_o</obj_property>
+      <obj_property name="ObjectShortName">fetch_in_accept_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_in_valid_o" type="logic">
+      <obj_property name="ElementShortName">fetch_in_valid_o</obj_property>
+      <obj_property name="ObjectShortName">fetch_in_valid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_in_error_o" type="logic">
+      <obj_property name="ElementShortName">fetch_in_error_o</obj_property>
+      <obj_property name="ObjectShortName">fetch_in_error_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_in_inst_o" type="array">
+      <obj_property name="ElementShortName">fetch_in_inst_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch_in_inst_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_out_rd_o" type="logic">
+      <obj_property name="ElementShortName">fetch_out_rd_o</obj_property>
+      <obj_property name="ObjectShortName">fetch_out_rd_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_out_flush_o" type="logic">
+      <obj_property name="ElementShortName">fetch_out_flush_o</obj_property>
+      <obj_property name="ObjectShortName">fetch_out_flush_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_out_invalidate_o" type="logic">
+      <obj_property name="ElementShortName">fetch_out_invalidate_o</obj_property>
+      <obj_property name="ObjectShortName">fetch_out_invalidate_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_out_pc_o" type="array">
+      <obj_property name="ElementShortName">fetch_out_pc_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch_out_pc_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/fetch_in_fault_o" type="logic">
+      <obj_property name="ElementShortName">fetch_in_fault_o</obj_property>
+      <obj_property name="ObjectShortName">fetch_in_fault_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_data_rd_o" type="array">
+      <obj_property name="ElementShortName">lsu_in_data_rd_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_data_rd_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_accept_o" type="logic">
+      <obj_property name="ElementShortName">lsu_in_accept_o</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_accept_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_ack_o" type="logic">
+      <obj_property name="ElementShortName">lsu_in_ack_o</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_ack_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_error_o" type="logic">
+      <obj_property name="ElementShortName">lsu_in_error_o</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_error_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_resp_tag_o" type="array">
+      <obj_property name="ElementShortName">lsu_in_resp_tag_o[10:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_resp_tag_o[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_addr_o" type="array">
+      <obj_property name="ElementShortName">lsu_out_addr_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_addr_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_data_wr_o" type="array">
+      <obj_property name="ElementShortName">lsu_out_data_wr_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_data_wr_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_rd_o" type="logic">
+      <obj_property name="ElementShortName">lsu_out_rd_o</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_rd_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_wr_o" type="array">
+      <obj_property name="ElementShortName">lsu_out_wr_o[3:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_wr_o[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_cacheable_o" type="logic">
+      <obj_property name="ElementShortName">lsu_out_cacheable_o</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_cacheable_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_req_tag_o" type="array">
+      <obj_property name="ElementShortName">lsu_out_req_tag_o[10:0]</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_req_tag_o[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_invalidate_o" type="logic">
+      <obj_property name="ElementShortName">lsu_out_invalidate_o</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_invalidate_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_writeback_o" type="logic">
+      <obj_property name="ElementShortName">lsu_out_writeback_o</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_writeback_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_out_flush_o" type="logic">
+      <obj_property name="ElementShortName">lsu_out_flush_o</obj_property>
+      <obj_property name="ObjectShortName">lsu_out_flush_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_load_fault_o" type="logic">
+      <obj_property name="ElementShortName">lsu_in_load_fault_o</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_load_fault_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/lsu_in_store_fault_o" type="logic">
+      <obj_property name="ElementShortName">lsu_in_store_fault_o</obj_property>
+      <obj_property name="ObjectShortName">lsu_in_store_fault_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/MEM_CACHE_ADDR_MIN" type="array">
+      <obj_property name="ElementShortName">MEM_CACHE_ADDR_MIN[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_CACHE_ADDR_MIN[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/MEM_CACHE_ADDR_MAX" type="array">
+      <obj_property name="ElementShortName">MEM_CACHE_ADDR_MAX[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_CACHE_ADDR_MAX[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/SUPPORT_MMU" type="array">
+      <obj_property name="ElementShortName">SUPPORT_MMU[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SUPPORT_MMU[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/STATE_W" type="array">
+      <obj_property name="ElementShortName">STATE_W[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STATE_W[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/STATE_IDLE" type="array">
+      <obj_property name="ElementShortName">STATE_IDLE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STATE_IDLE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/STATE_LEVEL_FIRST" type="array">
+      <obj_property name="ElementShortName">STATE_LEVEL_FIRST[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STATE_LEVEL_FIRST[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/STATE_LEVEL_SECOND" type="array">
+      <obj_property name="ElementShortName">STATE_LEVEL_SECOND[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STATE_LEVEL_SECOND[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_mmu/STATE_UPDATE" type="array">
+      <obj_property name="ElementShortName">STATE_UPDATE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">STATE_UPDATE[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/clk_i" type="logic">
+      <obj_property name="ElementShortName">clk_i</obj_property>
+      <obj_property name="ObjectShortName">clk_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/rst_i" type="logic">
+      <obj_property name="ElementShortName">rst_i</obj_property>
+      <obj_property name="ObjectShortName">rst_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/opcode_valid_i" type="logic">
+      <obj_property name="ElementShortName">opcode_valid_i</obj_property>
+      <obj_property name="ObjectShortName">opcode_valid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/opcode_opcode_i" type="array">
+      <obj_property name="ElementShortName">opcode_opcode_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_opcode_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/opcode_pc_i" type="array">
+      <obj_property name="ElementShortName">opcode_pc_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_pc_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/opcode_invalid_i" type="logic">
+      <obj_property name="ElementShortName">opcode_invalid_i</obj_property>
+      <obj_property name="ObjectShortName">opcode_invalid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/opcode_rd_idx_i" type="array">
+      <obj_property name="ElementShortName">opcode_rd_idx_i[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_rd_idx_i[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/opcode_ra_idx_i" type="array">
+      <obj_property name="ElementShortName">opcode_ra_idx_i[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_ra_idx_i[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/opcode_rb_idx_i" type="array">
+      <obj_property name="ElementShortName">opcode_rb_idx_i[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_rb_idx_i[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/opcode_ra_operand_i" type="array">
+      <obj_property name="ElementShortName">opcode_ra_operand_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_ra_operand_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/opcode_rb_operand_i" type="array">
+      <obj_property name="ElementShortName">opcode_rb_operand_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode_rb_operand_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_data_rd_i" type="array">
+      <obj_property name="ElementShortName">mem_data_rd_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_data_rd_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_accept_i" type="logic">
+      <obj_property name="ElementShortName">mem_accept_i</obj_property>
+      <obj_property name="ObjectShortName">mem_accept_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_ack_i" type="logic">
+      <obj_property name="ElementShortName">mem_ack_i</obj_property>
+      <obj_property name="ObjectShortName">mem_ack_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_error_i" type="logic">
+      <obj_property name="ElementShortName">mem_error_i</obj_property>
+      <obj_property name="ObjectShortName">mem_error_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_resp_tag_i" type="array">
+      <obj_property name="ElementShortName">mem_resp_tag_i[10:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_resp_tag_i[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_load_fault_i" type="logic">
+      <obj_property name="ElementShortName">mem_load_fault_i</obj_property>
+      <obj_property name="ObjectShortName">mem_load_fault_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_store_fault_i" type="logic">
+      <obj_property name="ElementShortName">mem_store_fault_i</obj_property>
+      <obj_property name="ObjectShortName">mem_store_fault_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_addr_o" type="array">
+      <obj_property name="ElementShortName">mem_addr_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_addr_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_data_wr_o" type="array">
+      <obj_property name="ElementShortName">mem_data_wr_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_data_wr_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_rd_o" type="logic">
+      <obj_property name="ElementShortName">mem_rd_o</obj_property>
+      <obj_property name="ObjectShortName">mem_rd_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_wr_o" type="array">
+      <obj_property name="ElementShortName">mem_wr_o[3:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_wr_o[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_cacheable_o" type="logic">
+      <obj_property name="ElementShortName">mem_cacheable_o</obj_property>
+      <obj_property name="ObjectShortName">mem_cacheable_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_req_tag_o" type="array">
+      <obj_property name="ElementShortName">mem_req_tag_o[10:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_req_tag_o[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_invalidate_o" type="logic">
+      <obj_property name="ElementShortName">mem_invalidate_o</obj_property>
+      <obj_property name="ObjectShortName">mem_invalidate_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_writeback_o" type="logic">
+      <obj_property name="ElementShortName">mem_writeback_o</obj_property>
+      <obj_property name="ObjectShortName">mem_writeback_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_flush_o" type="logic">
+      <obj_property name="ElementShortName">mem_flush_o</obj_property>
+      <obj_property name="ObjectShortName">mem_flush_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/writeback_valid_o" type="logic">
+      <obj_property name="ElementShortName">writeback_valid_o</obj_property>
+      <obj_property name="ObjectShortName">writeback_valid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/writeback_value_o" type="array">
+      <obj_property name="ElementShortName">writeback_value_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_value_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/writeback_exception_o" type="array">
+      <obj_property name="ElementShortName">writeback_exception_o[5:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_exception_o[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/stall_o" type="logic">
+      <obj_property name="ElementShortName">stall_o</obj_property>
+      <obj_property name="ObjectShortName">stall_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_addr_q" type="array">
+      <obj_property name="ElementShortName">mem_addr_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_addr_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_data_wr_q" type="array">
+      <obj_property name="ElementShortName">mem_data_wr_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_data_wr_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_rd_q" type="logic">
+      <obj_property name="ElementShortName">mem_rd_q</obj_property>
+      <obj_property name="ObjectShortName">mem_rd_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_wr_q" type="array">
+      <obj_property name="ElementShortName">mem_wr_q[3:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_wr_q[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_cacheable_q" type="logic">
+      <obj_property name="ElementShortName">mem_cacheable_q</obj_property>
+      <obj_property name="ObjectShortName">mem_cacheable_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_invalidate_q" type="logic">
+      <obj_property name="ElementShortName">mem_invalidate_q</obj_property>
+      <obj_property name="ObjectShortName">mem_invalidate_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_writeback_q" type="logic">
+      <obj_property name="ElementShortName">mem_writeback_q</obj_property>
+      <obj_property name="ObjectShortName">mem_writeback_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_flush_q" type="logic">
+      <obj_property name="ElementShortName">mem_flush_q</obj_property>
+      <obj_property name="ObjectShortName">mem_flush_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_unaligned_e1_q" type="logic">
+      <obj_property name="ElementShortName">mem_unaligned_e1_q</obj_property>
+      <obj_property name="ObjectShortName">mem_unaligned_e1_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_unaligned_e2_q" type="logic">
+      <obj_property name="ElementShortName">mem_unaligned_e2_q</obj_property>
+      <obj_property name="ObjectShortName">mem_unaligned_e2_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_load_q" type="logic">
+      <obj_property name="ElementShortName">mem_load_q</obj_property>
+      <obj_property name="ObjectShortName">mem_load_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_xb_q" type="logic">
+      <obj_property name="ElementShortName">mem_xb_q</obj_property>
+      <obj_property name="ObjectShortName">mem_xb_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_xh_q" type="logic">
+      <obj_property name="ElementShortName">mem_xh_q</obj_property>
+      <obj_property name="ObjectShortName">mem_xh_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_ls_q" type="logic">
+      <obj_property name="ElementShortName">mem_ls_q</obj_property>
+      <obj_property name="ObjectShortName">mem_ls_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/pending_lsu_e2_q" type="logic">
+      <obj_property name="ElementShortName">pending_lsu_e2_q</obj_property>
+      <obj_property name="ObjectShortName">pending_lsu_e2_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/issue_lsu_e1_w" type="logic">
+      <obj_property name="ElementShortName">issue_lsu_e1_w</obj_property>
+      <obj_property name="ObjectShortName">issue_lsu_e1_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/complete_ok_e2_w" type="logic">
+      <obj_property name="ElementShortName">complete_ok_e2_w</obj_property>
+      <obj_property name="ObjectShortName">complete_ok_e2_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/complete_err_e2_w" type="logic">
+      <obj_property name="ElementShortName">complete_err_e2_w</obj_property>
+      <obj_property name="ObjectShortName">complete_err_e2_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/delay_lsu_e2_w" type="logic">
+      <obj_property name="ElementShortName">delay_lsu_e2_w</obj_property>
+      <obj_property name="ObjectShortName">delay_lsu_e2_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/load_inst_w" type="logic">
+      <obj_property name="ElementShortName">load_inst_w</obj_property>
+      <obj_property name="ObjectShortName">load_inst_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/load_signed_inst_w" type="logic">
+      <obj_property name="ElementShortName">load_signed_inst_w</obj_property>
+      <obj_property name="ObjectShortName">load_signed_inst_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/store_inst_w" type="logic">
+      <obj_property name="ElementShortName">store_inst_w</obj_property>
+      <obj_property name="ObjectShortName">store_inst_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/req_lb_w" type="logic">
+      <obj_property name="ElementShortName">req_lb_w</obj_property>
+      <obj_property name="ObjectShortName">req_lb_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/req_lh_w" type="logic">
+      <obj_property name="ElementShortName">req_lh_w</obj_property>
+      <obj_property name="ObjectShortName">req_lh_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/req_lw_w" type="logic">
+      <obj_property name="ElementShortName">req_lw_w</obj_property>
+      <obj_property name="ObjectShortName">req_lw_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/req_sb_w" type="logic">
+      <obj_property name="ElementShortName">req_sb_w</obj_property>
+      <obj_property name="ObjectShortName">req_sb_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/req_sh_w" type="logic">
+      <obj_property name="ElementShortName">req_sh_w</obj_property>
+      <obj_property name="ObjectShortName">req_sh_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/req_sw_w" type="logic">
+      <obj_property name="ElementShortName">req_sw_w</obj_property>
+      <obj_property name="ObjectShortName">req_sw_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/req_sw_lw_w" type="logic">
+      <obj_property name="ElementShortName">req_sw_lw_w</obj_property>
+      <obj_property name="ObjectShortName">req_sw_lw_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/req_sh_lh_w" type="logic">
+      <obj_property name="ElementShortName">req_sh_lh_w</obj_property>
+      <obj_property name="ObjectShortName">req_sh_lh_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_addr_r" type="array">
+      <obj_property name="ElementShortName">mem_addr_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_addr_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_unaligned_r" type="logic">
+      <obj_property name="ElementShortName">mem_unaligned_r</obj_property>
+      <obj_property name="ObjectShortName">mem_unaligned_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_data_r" type="array">
+      <obj_property name="ElementShortName">mem_data_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_data_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_rd_r" type="logic">
+      <obj_property name="ElementShortName">mem_rd_r</obj_property>
+      <obj_property name="ObjectShortName">mem_rd_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/mem_wr_r" type="array">
+      <obj_property name="ElementShortName">mem_wr_r[3:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_wr_r[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/dcache_flush_w" type="logic">
+      <obj_property name="ElementShortName">dcache_flush_w</obj_property>
+      <obj_property name="ObjectShortName">dcache_flush_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/dcache_writeback_w" type="logic">
+      <obj_property name="ElementShortName">dcache_writeback_w</obj_property>
+      <obj_property name="ObjectShortName">dcache_writeback_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/dcache_invalidate_w" type="logic">
+      <obj_property name="ElementShortName">dcache_invalidate_w</obj_property>
+      <obj_property name="ObjectShortName">dcache_invalidate_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/resp_load_w" type="logic">
+      <obj_property name="ElementShortName">resp_load_w</obj_property>
+      <obj_property name="ObjectShortName">resp_load_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/resp_addr_w" type="array">
+      <obj_property name="ElementShortName">resp_addr_w[31:0]</obj_property>
+      <obj_property name="ObjectShortName">resp_addr_w[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/resp_byte_w" type="logic">
+      <obj_property name="ElementShortName">resp_byte_w</obj_property>
+      <obj_property name="ObjectShortName">resp_byte_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/resp_half_w" type="logic">
+      <obj_property name="ElementShortName">resp_half_w</obj_property>
+      <obj_property name="ObjectShortName">resp_half_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/resp_signed_w" type="logic">
+      <obj_property name="ElementShortName">resp_signed_w</obj_property>
+      <obj_property name="ObjectShortName">resp_signed_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/addr_lsb_r" type="array">
+      <obj_property name="ElementShortName">addr_lsb_r[1:0]</obj_property>
+      <obj_property name="ObjectShortName">addr_lsb_r[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/load_byte_r" type="logic">
+      <obj_property name="ElementShortName">load_byte_r</obj_property>
+      <obj_property name="ObjectShortName">load_byte_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/load_half_r" type="logic">
+      <obj_property name="ElementShortName">load_half_r</obj_property>
+      <obj_property name="ObjectShortName">load_half_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/load_signed_r" type="logic">
+      <obj_property name="ElementShortName">load_signed_r</obj_property>
+      <obj_property name="ObjectShortName">load_signed_r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/wb_result_r" type="array">
+      <obj_property name="ElementShortName">wb_result_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wb_result_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/fault_load_align_w" type="logic">
+      <obj_property name="ElementShortName">fault_load_align_w</obj_property>
+      <obj_property name="ObjectShortName">fault_load_align_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/fault_store_align_w" type="logic">
+      <obj_property name="ElementShortName">fault_store_align_w</obj_property>
+      <obj_property name="ObjectShortName">fault_store_align_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/fault_load_bus_w" type="logic">
+      <obj_property name="ElementShortName">fault_load_bus_w</obj_property>
+      <obj_property name="ObjectShortName">fault_load_bus_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/fault_store_bus_w" type="logic">
+      <obj_property name="ElementShortName">fault_store_bus_w</obj_property>
+      <obj_property name="ObjectShortName">fault_store_bus_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/fault_load_page_w" type="logic">
+      <obj_property name="ElementShortName">fault_load_page_w</obj_property>
+      <obj_property name="ObjectShortName">fault_load_page_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/fault_store_page_w" type="logic">
+      <obj_property name="ElementShortName">fault_store_page_w</obj_property>
+      <obj_property name="ObjectShortName">fault_store_page_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/MEM_CACHE_ADDR_MIN" type="array">
+      <obj_property name="ElementShortName">MEM_CACHE_ADDR_MIN[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_CACHE_ADDR_MIN[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/u_lsu/MEM_CACHE_ADDR_MAX" type="array">
+      <obj_property name="ElementShortName">MEM_CACHE_ADDR_MAX[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_CACHE_ADDR_MAX[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/clk_i" type="logic">
+      <obj_property name="ElementShortName">clk_i</obj_property>
+      <obj_property name="ObjectShortName">clk_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/rst_i" type="logic">
+      <obj_property name="ElementShortName">rst_i</obj_property>
+      <obj_property name="ObjectShortName">rst_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_data_rd_i" type="array">
+      <obj_property name="ElementShortName">mem_d_data_rd_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_d_data_rd_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_accept_i" type="logic">
+      <obj_property name="ElementShortName">mem_d_accept_i</obj_property>
+      <obj_property name="ObjectShortName">mem_d_accept_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_ack_i" type="logic">
+      <obj_property name="ElementShortName">mem_d_ack_i</obj_property>
+      <obj_property name="ObjectShortName">mem_d_ack_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_error_i" type="logic">
+      <obj_property name="ElementShortName">mem_d_error_i</obj_property>
+      <obj_property name="ObjectShortName">mem_d_error_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_resp_tag_i" type="array">
+      <obj_property name="ElementShortName">mem_d_resp_tag_i[10:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_d_resp_tag_i[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_accept_i" type="logic">
+      <obj_property name="ElementShortName">mem_i_accept_i</obj_property>
+      <obj_property name="ObjectShortName">mem_i_accept_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_valid_i" type="logic">
+      <obj_property name="ElementShortName">mem_i_valid_i</obj_property>
+      <obj_property name="ObjectShortName">mem_i_valid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_error_i" type="logic">
+      <obj_property name="ElementShortName">mem_i_error_i</obj_property>
+      <obj_property name="ObjectShortName">mem_i_error_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_inst_i" type="array">
+      <obj_property name="ElementShortName">mem_i_inst_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_i_inst_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/intr_i" type="logic">
+      <obj_property name="ElementShortName">intr_i</obj_property>
+      <obj_property name="ObjectShortName">intr_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/reset_vector_i" type="array">
+      <obj_property name="ElementShortName">reset_vector_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reset_vector_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/cpu_id_i" type="array">
+      <obj_property name="ElementShortName">cpu_id_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cpu_id_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_addr_o" type="array">
+      <obj_property name="ElementShortName">mem_d_addr_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_d_addr_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_data_wr_o" type="array">
+      <obj_property name="ElementShortName">mem_d_data_wr_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_d_data_wr_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_rd_o" type="logic">
+      <obj_property name="ElementShortName">mem_d_rd_o</obj_property>
+      <obj_property name="ObjectShortName">mem_d_rd_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_wr_o" type="array">
+      <obj_property name="ElementShortName">mem_d_wr_o[3:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_d_wr_o[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_cacheable_o" type="logic">
+      <obj_property name="ElementShortName">mem_d_cacheable_o</obj_property>
+      <obj_property name="ObjectShortName">mem_d_cacheable_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_req_tag_o" type="array">
+      <obj_property name="ElementShortName">mem_d_req_tag_o[10:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_d_req_tag_o[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_invalidate_o" type="logic">
+      <obj_property name="ElementShortName">mem_d_invalidate_o</obj_property>
+      <obj_property name="ObjectShortName">mem_d_invalidate_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_writeback_o" type="logic">
+      <obj_property name="ElementShortName">mem_d_writeback_o</obj_property>
+      <obj_property name="ObjectShortName">mem_d_writeback_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_d_flush_o" type="logic">
+      <obj_property name="ElementShortName">mem_d_flush_o</obj_property>
+      <obj_property name="ObjectShortName">mem_d_flush_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_rd_o" type="logic">
+      <obj_property name="ElementShortName">mem_i_rd_o</obj_property>
+      <obj_property name="ObjectShortName">mem_i_rd_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_flush_o" type="logic">
+      <obj_property name="ElementShortName">mem_i_flush_o</obj_property>
+      <obj_property name="ObjectShortName">mem_i_flush_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_invalidate_o" type="logic">
+      <obj_property name="ElementShortName">mem_i_invalidate_o</obj_property>
+      <obj_property name="ObjectShortName">mem_i_invalidate_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mem_i_pc_o" type="array">
+      <obj_property name="ElementShortName">mem_i_pc_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_i_pc_o[31:0]</obj_property>
    </wvobject>
    <wvobject fp_name="/tb_top/u_top/u_fpga_top/u_soc/u_core/u_core/mmu_lsu_writeback_w" type="logic">
       <obj_property name="ElementShortName">mmu_lsu_writeback_w</obj_property>

@@ -1,5 +1,26 @@
-
 # 临时记录草稿箱
+
+
+
+sw/apps/hello_world目录下编译的hello_world不能正常工作
+
+sw/目录下的hello_world可以工作，原因待查
+
+
+
+## rvcore实验
+
+修改makefile，使能在apps/app_name目录下各自编译
+
+### sw/apps/dhrystone测试
+
+### deps/coremark
+
+临时下载到此，试验完成后，添加到子模块中维护
+
+`https://github.com/eembc/coremark`
+
+## rvsoc实验
 
 ```sh
 

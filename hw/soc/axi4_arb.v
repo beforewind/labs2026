@@ -247,7 +247,7 @@ begin
     begin
         outport_arvalid_r = inport0_arvalid_i;
         outport_araddr_r  = inport0_araddr_i;
-        outport_arid_r    = inport0_arid_i;
+        outport_arid_r    = {2'b00, inport0_arid_i[1:0]}; // inport0_arid_i;
         outport_arlen_r   = inport0_arlen_i;
         outport_arburst_r = inport0_arburst_i;
     end
@@ -255,7 +255,7 @@ begin
     begin
         outport_arvalid_r = inport1_arvalid_i;
         outport_araddr_r  = inport1_araddr_i;
-        outport_arid_r    = inport1_arid_i;
+        outport_arid_r    = {2'b01, inport1_arid_i[1:0]}; //inport1_arid_i;
         outport_arlen_r   = inport1_arlen_i;
         outport_arburst_r = inport1_arburst_i;
     end
@@ -263,7 +263,7 @@ begin
     begin
         outport_arvalid_r = inport2_arvalid_i;
         outport_araddr_r  = inport2_araddr_i;
-        outport_arid_r    = inport2_arid_i;
+        outport_arid_r    = {2'b10, inport2_arid_i[1:0]}; //inport2_arid_i;
         outport_arlen_r   = inport2_arlen_i;
         outport_arburst_r = inport2_arburst_i;
     end
@@ -271,7 +271,7 @@ begin
     begin
         outport_arvalid_r = inport3_arvalid_i;
         outport_araddr_r  = inport3_araddr_i;
-        outport_arid_r    = inport3_arid_i;
+        outport_arid_r    = {2'b11, inport3_arid_i[1:0]}; //inport3_arid_i;
         outport_arlen_r   = inport3_arlen_i;
         outport_arburst_r = inport3_arburst_i;
     end
@@ -301,7 +301,7 @@ always @ *
 begin
     rd_resp_target_r = 4'b0;
 
-    case (outport_rid_i[3:2])
+    case (outport_rid_i[3:2])  // 高2bit译码 //
     2'd0:
         rd_resp_target_r[0] = 1'b1;
     2'd1:
@@ -326,22 +326,22 @@ assign outport_rready_o = (inport_rready_w & rd_resp_target_r) != 4'b0;
 
 assign inport0_rvalid_o = outport_rvalid_i & rd_resp_target_r[0];
 assign inport0_rdata_o  = outport_rdata_i;
-assign inport0_rid_o    = outport_rid_i;
+assign inport0_rid_o    = {2'b00, outport_rid_i[1:0]};  // outport_rid_i;  去掉高两位用于本模块内部译码,不改变外部低两位  //
 assign inport0_rresp_o  = outport_rresp_i;
 assign inport0_rlast_o  = outport_rlast_i;
 assign inport1_rvalid_o = outport_rvalid_i & rd_resp_target_r[1];
 assign inport1_rdata_o  = outport_rdata_i;
-assign inport1_rid_o    = outport_rid_i;
+assign inport1_rid_o    = {2'b00, outport_rid_i[1:0]};  // outport_rid_i;
 assign inport1_rresp_o  = outport_rresp_i;
 assign inport1_rlast_o  = outport_rlast_i;
 assign inport2_rvalid_o = outport_rvalid_i & rd_resp_target_r[2];
 assign inport2_rdata_o  = outport_rdata_i;
-assign inport2_rid_o    = outport_rid_i;
+assign inport2_rid_o    = {2'b00, outport_rid_i[1:0]};  // outport_rid_i;
 assign inport2_rresp_o  = outport_rresp_i;
 assign inport2_rlast_o  = outport_rlast_i;
 assign inport3_rvalid_o = outport_rvalid_i & rd_resp_target_r[3];
 assign inport3_rdata_o  = outport_rdata_i;
-assign inport3_rid_o    = outport_rid_i;
+assign inport3_rid_o    = {2'b00, outport_rid_i[1:0]};  // outport_rid_i;
 assign inport3_rresp_o  = outport_rresp_i;
 assign inport3_rlast_o  = outport_rlast_i;
 
@@ -464,7 +464,7 @@ begin
     begin
         outport_awvalid_r = inport0_awvalid_i;
         outport_awaddr_r  = inport0_awaddr_i;
-        outport_awid_r    = inport0_awid_i;
+        outport_awid_r    = {2'b00, inport0_awid_i[1:0]};  // inport0_awid_i;
         outport_awlen_r   = inport0_awlen_i;
         outport_awburst_r = inport0_awburst_i;
         outport_wvalid_r  = inport0_wvalid_i;
@@ -476,7 +476,7 @@ begin
     begin
         outport_awvalid_r = inport1_awvalid_i;
         outport_awaddr_r  = inport1_awaddr_i;
-        outport_awid_r    = inport1_awid_i;
+        outport_awid_r    = {2'b01, inport1_awid_i[1:0]};  // inport1_awid_i;
         outport_awlen_r   = inport1_awlen_i;
         outport_awburst_r = inport1_awburst_i;
         outport_wvalid_r  = inport1_wvalid_i;
@@ -488,7 +488,7 @@ begin
     begin
         outport_awvalid_r = inport2_awvalid_i;
         outport_awaddr_r  = inport2_awaddr_i;
-        outport_awid_r    = inport2_awid_i;
+        outport_awid_r    = {2'b10, inport2_awid_i[1:0]};  // inport2_awid_i;
         outport_awlen_r   = inport2_awlen_i;
         outport_awburst_r = inport2_awburst_i;
         outport_wvalid_r  = inport2_wvalid_i;
@@ -500,7 +500,7 @@ begin
     begin
         outport_awvalid_r = inport3_awvalid_i;
         outport_awaddr_r  = inport3_awaddr_i;
-        outport_awid_r    = inport3_awid_i;
+        outport_awid_r    = {2'b11, inport3_awid_i[1:0]};  // inport3_awid_i;
         outport_awlen_r   = inport3_awlen_i;
         outport_awburst_r = inport3_awburst_i;
         outport_wvalid_r  = inport3_wvalid_i;
@@ -542,7 +542,7 @@ always @ *
 begin
     wr_resp_target_r = 4'b0;
 
-    case (outport_bid_i[3:2])
+    case (outport_bid_i[3:2])  // bid是返回来的awid //
     2'd0:
         wr_resp_target_r[0] = 1'b1;
     2'd1:
@@ -565,16 +565,16 @@ assign inport_bready_w[3] = inport3_bready_i;
 assign outport_bready_o = (inport_bready_w & wr_resp_target_r) != 4'b0;
 
 assign inport0_bvalid_o = outport_bvalid_i & wr_resp_target_r[0];
-assign inport0_bid_o    = outport_bid_i;
+assign inport0_bid_o    = {2'b00, outport_bid_i[1:0]}; // outport_bid_i;  去掉本模块添加的高两位用于模块内译码的awid //
 assign inport0_bresp_o  = outport_bresp_i;
 assign inport1_bvalid_o = outport_bvalid_i & wr_resp_target_r[1];
-assign inport1_bid_o    = outport_bid_i;
+assign inport1_bid_o    = {2'b00, outport_bid_i[1:0]}; // outport_bid_i;
 assign inport1_bresp_o  = outport_bresp_i;
 assign inport2_bvalid_o = outport_bvalid_i & wr_resp_target_r[2];
-assign inport2_bid_o    = outport_bid_i;
+assign inport2_bid_o    = {2'b00, outport_bid_i[1:0]}; // outport_bid_i;
 assign inport2_bresp_o  = outport_bresp_i;
 assign inport3_bvalid_o = outport_bvalid_i & wr_resp_target_r[3];
-assign inport3_bid_o    = outport_bid_i;
+assign inport3_bid_o    = {2'b00, outport_bid_i[1:0]}; // outport_bid_i;
 assign inport3_bresp_o  = outport_bresp_i;
 
 endmodule

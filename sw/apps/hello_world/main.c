@@ -6,6 +6,7 @@
 
 #include "spi_lite.h"
 #include "printf.h"
+#include "timer.h"
 
 void LogHex(void *Data,int Len);
 
@@ -17,10 +18,24 @@ int main(int argc, char *argv[])
     int i;
     unsigned char Buf[256];
     int Id = 0;
-    for(i = 0; i < 8; i++) {
-       printf("helloworld!\n");
-    }
-
+    unsigned long start;
+    unsigned long end1,end2;
+    unsigned long instret_start,instret_end1,instret_end2;
+    start = cycle_now();
+    end1 = cycle_now();
+    instret_start = instret_now();
+    instret_end1 = instret_now();
+    printf("helloworld!\n");
+    end2 = cycle_now();
+    instret_end2 = instret_now();
+    printf("start cycle: %ld\n", start);
+    printf("end1 cycle: %ld\n", end1);
+    printf("end2 cycle: %ld\n", end2);
+    printf("instret 1,2,3: %ld, %ld, %ld\n", instret_start, instret_end1, instret_end2);
+    printf("elapsed cycles of cycle_now: %ld,   printf:%ld\n", end1 - start, end2 - end1);
+    printf("elapsed instructions of instret_now: %ld,  printf:%ld\n", instret_end1 - instret_start, instret_end2 - instret_end1);
+    
+#if 0
     printf("Spi read test\n");
     memset(Buf,0x55,sizeof(Buf));
     spi_cs(0);
@@ -65,6 +80,7 @@ int main(int argc, char *argv[])
 
     printf("\n");
     LogHex(Buf,sizeof(Buf));
+#endif
 
     return 0;
 }

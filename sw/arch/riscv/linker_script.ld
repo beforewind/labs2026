@@ -43,15 +43,23 @@ SECTIONS
     *(COMMON)
     /* Allocate room for stack */
     .   =  ALIGN(8) ;
+    _bss_end = .;
+    _end = .;
+/*
     .   += 4096 ;
-    _sp =  . - 16;
+    _sp =  . - 16; */
   } > sram
 
+/*
   . = ALIGN(4);
   _end = . ;
+  */
 
   .payload :
   {
     *(.payload)
   }
+
+  /* 设置栈为RAM的顶-16 */
+  _sp = ORIGIN(sram) + LENGTH(sram) -16;
 }
