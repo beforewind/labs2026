@@ -27,8 +27,8 @@ begin
     repeat (5) @(posedge clk);
     rst = 0;	
 	
-	#10000000
-	$finish;
+	//#10000000
+	//$finish;
 	
 end
 
@@ -67,6 +67,17 @@ begin
         $write("received byte: %02x\n", byte_from_dut);
 		$fwrite(file_log, "%c", byte_from_dut);
 	end
+end
+
+initial
+begin
+    #10000000
+    
+    // close file
+    if (file_log) begin
+        $fclose(file_log);
+    end
+    $stop;
 end
 
 //-----------------------------------------------------------------------------------------------------------------------------
