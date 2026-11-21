@@ -3,6 +3,9 @@
 build/fpga/uart2mem/*
 !build/fpga/uart2mem/*.xpr
 !build/fpga/uart2mem/*.wcfg
+build/fpga/uart2mem_solution/*
+!build/fpga/uart2mem_solution/*.xpr
+!build/fpga/uart2mem_solution/*.wcfg
 
 build/fpga/rvsoc/*
 !build/fpga/rvsoc/*.tcl

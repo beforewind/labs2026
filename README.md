@@ -41,6 +41,8 @@ git clone https://github.com/beforewind/labs2026.git --recursive
 
 ### rvcore设计与优化
 
+分析rvcore的流水线架构，添加对instret计数器的支持，用coremark/dhrystone等benchmark测试执行周期数和指令数，分析访存延时，修改axi4_arb.v支持多Master访问，添加icach和dcache，测试并计算优化后的指标。
+
 ## 致谢
 
 实验源码、脚本和文档综合了多个网络来源，未一一列出，在此表示感谢！
