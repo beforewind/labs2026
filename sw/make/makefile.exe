@@ -111,7 +111,7 @@ endef
 ###############################################################################
 # Rules
 ###############################################################################
-BUILD_TARGETS = $(EXE_DIR)$(TARGET)
+BUILD_TARGETS = $(EXE_DIR)$(TARGET).elf
 
 ifeq ($(ENABLE_BIN),yes)
   BUILD_TARGETS += $(EXE_DIR)$(TARGET).bin
@@ -135,20 +135,20 @@ endif
 
 $(foreach src,$(SRC),$(eval $(call template_c,$(src))))
 
-$(EXE_DIR)$(TARGET): $(OBJ) | $(EXE_DIR) 
+$(EXE_DIR)$(TARGET).elf: $(OBJ) | $(EXE_DIR) 
 	@echo "# Building $(notdir $@)"
-	$(GCC) -o $(EXE_DIR)$(TARGET) $(OBJ) $(LFLAGS)
+	$(GCC) -o $(EXE_DIR)$(TARGET).elf $(OBJ) $(LFLAGS)
 
-$(EXE_DIR)$(TARGET).bin: $(EXE_DIR)$(TARGET)
+$(EXE_DIR)$(TARGET).bin: $(EXE_DIR)$(TARGET).elf
 	@echo "# Building $(notdir $@)"
 	$(OBJCOPY) -O binary $< $@
 
-$(EXE_DIR)$(TARGET).lst: $(EXE_DIR)$(TARGET)
+$(EXE_DIR)$(TARGET).lst: $(EXE_DIR)$(TARGET).elf
 	@echo "# Building $(notdir $@)"
 	$(OBJDUMP) -d $< > $@
 
 run:
-	$(RUN_PREFIX) $(EXE_DIR)$(TARGET) $(RUN_ARGS)
+	$(RUN_PREFIX) $(EXE_DIR)$(TARGET).elf $(RUN_ARGS)
 
 clean:
 	rm -rf $(EXE_DIR) $(OBJ_DIR) $(DEP_DIR)

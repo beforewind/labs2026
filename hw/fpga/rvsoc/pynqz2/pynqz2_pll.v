@@ -82,11 +82,13 @@ PLLE2_BASE
     .CLKFBOUT_PHASE(0.0),         // Phase offset in degrees of CLKFB, (-360-360)
     .CLKIN1_PERIOD(8.0),         // 125Mhz, Input clock period in ns resolution
     .CLKFBOUT_MULT(8),     // VCO=1000MHz
+//    .CLKFBOUT_MULT(11),     // VCO=1375MHz
 
     // CLKOUTx_DIVIDE: Divide amount for each CLKOUT(1-128)
-    .CLKOUT0_DIVIDE(10), // CLK0=100MHz
+    .CLKOUT0_DIVIDE(10), // CLK0=100MHz, don't care
     .CLKOUT1_DIVIDE(20), // CLK1=50MHz
-    .CLKOUT2_DIVIDE(40), // CLK2=25MHz
+//    .CLKOUT1_DIVIDE(25), // CLK1=55MHz
+    .CLKOUT2_DIVIDE(40), // CLK2=25MHz, don't care
 
     // CLKOUTx_DUTY_CYCLE: Duty cycle for each CLKOUT
     .CLKOUT0_DUTY_CYCLE(0.5),

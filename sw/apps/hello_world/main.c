@@ -26,6 +26,7 @@ int main(int argc, char *argv[])
     instret_start = instret_now();
     instret_end1 = instret_now();
     printf("helloworld!\n");
+#if 0
     end2 = cycle_now();
     instret_end2 = instret_now();
     printf("start cycle: %ld\n", start);
@@ -34,7 +35,8 @@ int main(int argc, char *argv[])
     printf("instret 1,2,3: %ld, %ld, %ld\n", instret_start, instret_end1, instret_end2);
     printf("elapsed cycles of cycle_now: %ld,   printf:%ld\n", end1 - start, end2 - end1);
     printf("elapsed instructions of instret_now: %ld,  printf:%ld\n", instret_end1 - instret_start, instret_end2 - instret_end1);
-    
+#endif
+
 #if 0
     printf("Spi read test\n");
     memset(Buf,0x55,sizeof(Buf));

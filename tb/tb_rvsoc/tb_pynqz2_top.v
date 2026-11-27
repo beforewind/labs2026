@@ -233,6 +233,12 @@ begin
     if (is_self_jal)
 	begin
         $write("Stop sim at self jal instruction\n");
+        // cycles
+        $display("run cycles = :%d\n", u_top.u_fpga_top.u_soc.u_core.u_core.u_csr.u_csrfile.csr_mcycle_r);
+        
+        // instrets
+        $display("retired instructions = :%d\n", u_top.u_fpga_top.u_soc.u_core.u_core.u_csr.u_csrfile.csr_minstret_r);
+        
         // close file
         if (file_log) begin
             $fclose(file_log);

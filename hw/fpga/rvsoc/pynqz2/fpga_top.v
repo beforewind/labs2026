@@ -7,7 +7,6 @@ module fpga_top
 #(
      parameter CLK_FREQ         = 50000000
     ,parameter BAUDRATE         = 115200
-    ,parameter UART_SPEED       = 115200
     ,parameter C_SCK_RATIO      = 50
 )
 //-----------------------------------------------------------------
@@ -86,7 +85,7 @@ assign rst_cpu_w       = ~enable_w[`DBG_BIT_RELEASE_RESET];
 dbg_bridge
 #(
      .CLK_FREQ  (CLK_FREQ)
-    ,.UART_SPEED(UART_SPEED)
+    ,.UART_SPEED(BAUDRATE)
 )
 u_dbg
 (
@@ -208,8 +207,9 @@ axi_ram (
     .s_axi_rready (axi_mem_rready_w)
 );
 
-
-riscv_soc
+//
+//riscv_soc  // ori
+soc_top
 #(
      .CLK_FREQ(CLK_FREQ)
     ,.BAUDRATE(BAUDRATE)

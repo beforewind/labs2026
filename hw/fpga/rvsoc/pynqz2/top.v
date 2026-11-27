@@ -46,9 +46,8 @@ assign led[3:0] = gpio_output_w[3:0];
 fpga_top
 #(
     .CLK_FREQ(50000000)  // 50Mhz
-//    .CLK_FREQ(25000000)  // 25Mhz
+//    .CLK_FREQ(55000000)  // 55Mhz
     ,.BAUDRATE(115200)
-    ,.UART_SPEED(115200)    // Debug bridge UART baud (should match BAUDRATE)
     ,.C_SCK_RATIO(50)
 )
 u_fpga_top
