@@ -11,6 +11,7 @@ build/fpga/rvsoc/*
 !build/fpga/rvsoc/*.xpr
 !build/fpga/rvsoc/*.wcfg
 !build/fpga/rvsoc/top.bit
+!build/fpga/rvsoc/top_opt.bit
 
 build/fpga/opt/*
 !build/fpga/opt/*.tcl
@@ -42,6 +43,11 @@ sw/apps/coremark_xheep/build.*
 
 sw/apps/rv32i_official*
 
+tests/isa/generated*
+
+
 hw/fpga/rvsoc_ori*
+
+
 
 

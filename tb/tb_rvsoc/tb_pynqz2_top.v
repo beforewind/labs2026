@@ -61,9 +61,9 @@ begin
         mem[i] = 0;
 	
     //f = $fopen("./build/hello_world.bin", "rb");
-    f = $fopen("../../../../../../../sw/apps/hello_world/build.riscv.hello_world/hello_world.bin", "rb");
+    //f = $fopen("../../../../../../../sw/apps/hello_world/build.riscv.hello_world/hello_world.bin", "rb");
     //f = $fopen("../../../../../../../sw/build.riscv.hello_world/hello_world.bin", "rb");
-    //f = $fopen("../../../../../../../sw/apps/dhrystone/build.riscv.dhrystone/dhrystone.bin", "rb");
+    f = $fopen("../../../../../../../sw/apps/dhrystone/build.riscv.dhrystone/dhrystone.bin", "rb");
     //f = $fopen("../../../../../../../sw/apps/coremark_xheep/build.riscv.coremark/coremark.bin", "rb");
     file_size = $fread(mem, f);
     $fclose(f);

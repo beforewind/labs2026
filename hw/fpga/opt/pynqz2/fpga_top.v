@@ -7,7 +7,6 @@ module fpga_top
 #(
      parameter CLK_FREQ         = 50000000
     ,parameter BAUDRATE         = 115200
-    ,parameter UART_SPEED       = 115200
     ,parameter C_SCK_RATIO      = 50
 )
 //-----------------------------------------------------------------
@@ -34,6 +33,12 @@ module fpga_top
     ,output          spi_mosi_o
     ,output          spi_cs_o
 );
+
+localparam DATA_WIDTH         = 32;
+localparam ADDR_WIDTH         = 16;
+localparam STRB_WIDTH         = DATA_WIDTH/8;
+localparam ID_WIDTH           = 4;
+
 
 //-------------------------------------------------------------
 // Debug
@@ -86,7 +91,7 @@ assign rst_cpu_w       = ~enable_w[`DBG_BIT_RELEASE_RESET];
 dbg_bridge
 #(
      .CLK_FREQ  (CLK_FREQ)
-    ,.UART_SPEED(UART_SPEED)
+    ,.UART_SPEED(BAUDRATE)
 )
 u_dbg
 (
@@ -159,17 +164,17 @@ wire           axi_mem_rready_w;
 
 
 axi_ram #(
-    .DATA_WIDTH(32),
-    .ADDR_WIDTH(16),  // 16-64KB，18-256KB
-    .STRB_WIDTH(32/8),
-    .ID_WIDTH(4),
+    .DATA_WIDTH(DATA_WIDTH),
+    .ADDR_WIDTH(ADDR_WIDTH),
+    .STRB_WIDTH(STRB_WIDTH),
+    .ID_WIDTH(ID_WIDTH),
     .PIPELINE_OUTPUT(0)
 )
 axi_ram (
     .clk          (clk_i),
     .rst          (rst_i),
     .s_axi_awid   (axi_mem_awid_w),
-    .s_axi_awaddr (axi_mem_awaddr_w),
+    .s_axi_awaddr (axi_mem_awaddr_w[ADDR_WIDTH-1:0]),
     .s_axi_awlen  (axi_mem_awlen_w),
     .s_axi_awsize (3'b010),
     .s_axi_awburst(axi_mem_awburst_w),
@@ -191,7 +196,7 @@ axi_ram (
     .s_axi_bready (axi_mem_bready_w),
 
     .s_axi_arid   (axi_mem_arid_w),
-    .s_axi_araddr (axi_mem_araddr_w),
+    .s_axi_araddr (axi_mem_araddr_w[ADDR_WIDTH-1:0]),
     .s_axi_arlen  (axi_mem_arlen_w),
     .s_axi_arsize (3'b010),
     .s_axi_arburst(axi_mem_arburst_w),

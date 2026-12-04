@@ -587,7 +587,7 @@ axi4lite_axi4_conv u_conv
     ,.outport_awaddr_o ( s_axi_awaddr[DBG_IDX*ADDR_WIDTH+:ADDR_WIDTH])
     ,.outport_awid_o   (   s_axi_awid[DBG_IDX*ID_WIDTH+:ID_WIDTH])
     ,.outport_awlen_o  (  s_axi_awlen[DBG_IDX*8+:8])
-    ,.outport_awburst_o(s_axi_awburst[DBG_IDX*1+:1])
+    ,.outport_awburst_o(s_axi_awburst[DBG_IDX*2+:2])
     ,.outport_wvalid_o ( s_axi_wvalid[DBG_IDX*1+:1])
     ,.outport_wdata_o  (  s_axi_wdata[DBG_IDX*DATA_WIDTH+:DATA_WIDTH])
     ,.outport_wstrb_o  (  s_axi_wstrb[DBG_IDX*STRB_WIDTH+:STRB_WIDTH])
@@ -597,7 +597,7 @@ axi4lite_axi4_conv u_conv
     ,.outport_araddr_o ( s_axi_araddr[DBG_IDX*ADDR_WIDTH+:ADDR_WIDTH])
     ,.outport_arid_o   (   s_axi_arid[DBG_IDX*ID_WIDTH+:ID_WIDTH])
     ,.outport_arlen_o  (  s_axi_arlen[DBG_IDX*8+:8])
-    ,.outport_arburst_o(s_axi_arburst[DBG_IDX*1+:1])
+    ,.outport_arburst_o(s_axi_arburst[DBG_IDX*2+:2])
     ,.outport_rready_o ( s_axi_rready[DBG_IDX*1+:1])
 );
 
@@ -626,8 +626,8 @@ assign s_axi_wuser   = 0;
 riscv_top
 #(
      .CORE_ID            (0)
-    ,.MEM_CACHE_ADDR_MIN (32'h80000000)
-    ,.MEM_CACHE_ADDR_MAX (32'h8FFFFFFF)
+    ,.MEM_CACHE_ADDR_MIN (32'h00000000)
+    ,.MEM_CACHE_ADDR_MAX (32'h0FFFFFFF)
 )
 u_core
 (
@@ -650,7 +650,7 @@ u_core
     ,.axi_i_awaddr_o ( s_axi_awaddr[INST_IDX*ADDR_WIDTH+:ADDR_WIDTH])
     ,.axi_i_awid_o   (   s_axi_awid[INST_IDX*ID_WIDTH+:ID_WIDTH])
     ,.axi_i_awlen_o  (  s_axi_awlen[INST_IDX*8+:8])
-    ,.axi_i_awburst_o(s_axi_awburst[INST_IDX*1+:1])
+    ,.axi_i_awburst_o(s_axi_awburst[INST_IDX*2+:2])
     ,.axi_i_wvalid_o ( s_axi_wvalid[INST_IDX*1+:1])
     ,.axi_i_wdata_o  (  s_axi_wdata[INST_IDX*DATA_WIDTH+:DATA_WIDTH])
     ,.axi_i_wstrb_o  (  s_axi_wstrb[INST_IDX*STRB_WIDTH+:STRB_WIDTH])
@@ -660,7 +660,7 @@ u_core
     ,.axi_i_araddr_o ( s_axi_araddr[INST_IDX*ADDR_WIDTH+:ADDR_WIDTH])
     ,.axi_i_arid_o   (   s_axi_arid[INST_IDX*ID_WIDTH+:ID_WIDTH])
     ,.axi_i_arlen_o  (  s_axi_arlen[INST_IDX*8+:8])
-    ,.axi_i_arburst_o(s_axi_arburst[INST_IDX*1+:1])
+    ,.axi_i_arburst_o(s_axi_arburst[INST_IDX*2+:2])
     ,.axi_i_rready_o ( s_axi_rready[INST_IDX*1+:1])
 
     ,.axi_d_awready_i(s_axi_awready[DATA_IDX*1+:1])
@@ -678,7 +678,7 @@ u_core
     ,.axi_d_awaddr_o ( s_axi_awaddr[DATA_IDX*ADDR_WIDTH+:ADDR_WIDTH])
     ,.axi_d_awid_o   (   s_axi_awid[DATA_IDX*ID_WIDTH+:ID_WIDTH])
     ,.axi_d_awlen_o  (  s_axi_awlen[DATA_IDX*8+:8])
-    ,.axi_d_awburst_o(s_axi_awburst[DATA_IDX*1+:1])
+    ,.axi_d_awburst_o(s_axi_awburst[DATA_IDX*2+:2])
     ,.axi_d_wvalid_o ( s_axi_wvalid[DATA_IDX*1+:1])
     ,.axi_d_wdata_o  (  s_axi_wdata[DATA_IDX*DATA_WIDTH+:DATA_WIDTH])
     ,.axi_d_wstrb_o  (  s_axi_wstrb[DATA_IDX*STRB_WIDTH+:STRB_WIDTH])
@@ -688,7 +688,7 @@ u_core
     ,.axi_d_araddr_o ( s_axi_araddr[DATA_IDX*ADDR_WIDTH+:ADDR_WIDTH])
     ,.axi_d_arid_o   (   s_axi_arid[DATA_IDX*ID_WIDTH+:ID_WIDTH])
     ,.axi_d_arlen_o  (  s_axi_arlen[DATA_IDX*8+:8])
-    ,.axi_d_arburst_o(s_axi_arburst[DATA_IDX*1+:1])
+    ,.axi_d_arburst_o(s_axi_arburst[DATA_IDX*2+:2])
     ,.axi_d_rready_o ( s_axi_rready[DATA_IDX*1+:1])
 
     ,.intr_i(irq_w)
@@ -700,6 +700,7 @@ u_core
 
 // 
 //peripherals_top
+wire [6:0]  spi_cs_w;
 core_soc
 #(
      .CLK_FREQ(CLK_FREQ)
@@ -733,7 +734,7 @@ u_peri
     ,.spi_miso_i      (spi_miso_i)
     ,.spi_clk_o       (spi_clk_o)
     ,.spi_mosi_o      (spi_mosi_o)
-    ,.spi_cs_o        (spi_cs_o)
+    ,.spi_cs_o        ({spi_cs_w, spi_cs_o})
 
     ,.uart_rx_i       (uart_txd_i)
     ,.uart_tx_o       (uart_rxd_o)
