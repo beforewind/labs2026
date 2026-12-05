@@ -626,8 +626,8 @@ assign s_axi_wuser   = 0;
 riscv_top
 #(
      .CORE_ID            (0)
-    ,.MEM_CACHE_ADDR_MIN (32'h00000000)
-    ,.MEM_CACHE_ADDR_MAX (32'h0FFFFFFF)
+    ,.MEM_CACHE_ADDR_MIN (32'h80000000)
+    ,.MEM_CACHE_ADDR_MAX (32'h8FFFFFFF)
 )
 u_core
 (
